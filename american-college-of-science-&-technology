@@ -1,0 +1,329 @@
+{
+  "id": "american-college-of-science-and-technology",
+  "name": "American College of Science & Technology",
+  "slug": "american-college-of-science-and-technology",
+  "type": "Private",
+  "category": "Tertiary Education Institution and TVET College",
+  "description": "American College of Science and Technology (ACOSAT) is a privately owned tertiary and technical education institution located at 33 Circular Road, Freetown, Sierra Leone. The college focuses on information and communication technology, science, technology, engineering, mathematics, and practical skills development.",
+  "about": "American College of Science and Technology, also known as ACOSAT, describes its mission as equipping students with practical skills for employment, entrepreneurship and careers in technology. Its published academic information lists programmes in software engineering, network administration, web development, SPSS, SQL databases, mobile systems, cybersecurity, and graphic design and multimedia technology. The institution states that it received recognition from Sierra Leone's Tertiary Education Commission on 11 January 2021, with registration number 062, and approval from the Ministry of Technical and Higher Education as a TVET college on 9 September 2020. The college's website also describes two-year study pathways leading to an Associate Degree or College Diploma, subject to completion of the institution's stated requirements.",
+  "location": "33 Circular Road, Freetown, Western Area, Sierra Leone",
+  "established": null,
+  "studentPopulation": null,
+  "campusIds": [
+    "american-college-of-science-and-technology:campus:1"
+  ],
+  "parentInstitutionId": null,
+  "parentInstitutionName": null,
+  "awardingBodyId": null,
+  "awardingBodyName": null,
+  "contact": {
+    "email": "edu@acosatsl.com",
+    "phone": "+232 88 488 724 / +232 78 247 704",
+    "website": "https://acosatsl.com/"
+  },
+  "levels": [
+    "Certificate",
+    "Diploma",
+    "Associate Degree"
+  ],
+  "departments": [
+    "Information and Communication Technology",
+    "Software Engineering",
+    "Network Administration",
+    "Web Development",
+    "Cybersecurity",
+    "Graphic Design and Multimedia Technology"
+  ],
+  "tags": [
+    "Private Institution",
+    "Tertiary Education",
+    "TVET",
+    "Information Technology",
+    "Computer Science",
+    "Software Engineering",
+    "Network Administration",
+    "Web Development",
+    "Cybersecurity",
+    "Database Management",
+    "Mobile Systems",
+    "Graphic Design",
+    "Multimedia Technology",
+    "STEM",
+    "Skills Development",
+    "Entrepreneurship"
+  ],
+  "facilities": [],
+  "applicationProcess": [
+    {
+      "step": 1,
+      "title": "Pay the Application Fee",
+      "description": "Visit the designated bank to pay the application fee and keep the physical bank teller as proof of payment."
+    },
+    {
+      "step": 2,
+      "title": "Verify Payment",
+      "description": "Take the bank teller to the college administration office so staff can verify the payment."
+    },
+    {
+      "step": 3,
+      "title": "Receive an OTP",
+      "description": "After payment verification, the administration office provides a unique One-Time Password (OTP) for online registration."
+    },
+    {
+      "step": 4,
+      "title": "Create an Online Account",
+      "description": "Visit the college website and use the OTP to access the registration page and create a personal account."
+    },
+    {
+      "step": 5,
+      "title": "Complete the Application Form",
+      "description": "Fill in and submit the online application form. The college states that an automated confirmation email is sent after submission."
+    },
+    {
+      "step": 6,
+      "title": "Attend the Admission Interview",
+      "description": "Applicants whose applications are reviewed are notified by email of their interview date and time."
+    },
+    {
+      "step": 7,
+      "title": "Present Original Academic Credentials",
+      "description": "Attend the interview in person and bring original academic credentials for physical verification by the admissions panel."
+    },
+    {
+      "step": 8,
+      "title": "Wait for Shortlisting",
+      "description": "The admissions board reviews applicants' performance and documents before publishing the shortlist of successful candidates."
+    },
+    {
+      "step": 9,
+      "title": "Receive an Admission Letter",
+      "description": "Applicants who are selected receive a formal admission approval letter from the college."
+    }
+  ],
+  "requiredDocuments": [],
+  "accreditationStatus": "The college's official accreditation page states that it received full recognition from the Tertiary Education Commission (TEC) on 11 January 2021 as a certified tertiary education institution, registration number 062. The same page states that the Ministry of Technical and Higher Education approved it as a TVET college on 9 September 2020. A TEC institutional listing also records American College of Science & Technology at 33 Circular Road, Freetown, offering certificate and diploma programmes accredited by the National Council for Technical, Vocational and Other Academic Awards (NCTVA). These records support its historical registration and approval claims; current programme-specific accreditation should be checked with the relevant authorities.",
+  "lastVerifiedAt": "2026-12-01",
+  "admissionCycle": null,
+  "warnings": [
+    "The institution's website uses both American College of Science and Technology and ACOSAT University as branding. The legal institution name stated on its website is American College of Science and Technology.",
+    "The college's claims about its TEC recognition and Ministry approval are published on its own website. Applicants should independently confirm current registration and programme accreditation with the relevant Sierra Leone authorities.",
+    "The institution describes two-year Associate Degree pathways on its website, but the older TEC listing reviewed records certificate and diploma programmes. The regulatory status of the Associate Degree pathways should be confirmed before relying on them.",
+    "The website lists several courses but does not consistently state the qualification level, duration, current availability or programme-specific accreditation for each course.",
+    "The college's application instructions describe a bank payment and OTP-based registration process. The current application fee and designated bank details were not verified.",
+    "The website does not provide a verified current tuition-fee schedule, student population or admission cycle.",
+    "The establishment year could not be confirmed from a reliable institutional or regulatory record."
+  ],
+  "campuses": [
+    {
+      "id": "american-college-of-science-and-technology:campus:1",
+      "institutionId": "american-college-of-science-and-technology",
+      "name": "Freetown Campus",
+      "address": "33 Circular Road, Freetown, Sierra Leone",
+      "district": "Western Area Urban",
+      "region": "Western Area",
+      "sourceIds": [
+        "american-college-of-science-and-technology:source:1",
+        "american-college-of-science-and-technology:source:2",
+        "american-college-of-science-and-technology:source:3"
+      ]
+    }
+  ],
+  "programs": [
+    {
+      "id": "american-college-of-science-and-technology:program:1",
+      "institutionId": "american-college-of-science-and-technology",
+      "campusIds": [
+        "american-college-of-science-and-technology:campus:1"
+      ],
+      "name": "Software Engineering",
+      "department": "Information and Communication Technology",
+      "level": "Diploma",
+      "levels": [
+        "Diploma"
+      ],
+      "durationMonths": null,
+      "description": "The college lists Software Engineering as a diploma programme focused on developing skills for designing, developing and managing software.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "american-college-of-science-and-technology:program:2",
+      "institutionId": "american-college-of-science-and-technology",
+      "campusIds": [
+        "american-college-of-science-and-technology:campus:1"
+      ],
+      "name": "Network Administration",
+      "department": "Information and Communication Technology",
+      "level": "Diploma",
+      "levels": [
+        "Diploma"
+      ],
+      "durationMonths": null,
+      "description": "The college lists Network Administration as a diploma programme covering the skills needed to design, create and manage network infrastructure.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "american-college-of-science-and-technology:program:3",
+      "institutionId": "american-college-of-science-and-technology",
+      "campusIds": [
+        "american-college-of-science-and-technology:campus:1"
+      ],
+      "name": "Web Development",
+      "department": "Information and Communication Technology",
+      "level": null,
+      "levels": [],
+      "durationMonths": null,
+      "description": "Web Development is listed on the college's programme page. The specific qualification level and duration are not stated on that page.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "american-college-of-science-and-technology:program:4",
+      "institutionId": "american-college-of-science-and-technology",
+      "campusIds": [
+        "american-college-of-science-and-technology:campus:1"
+      ],
+      "name": "SPSS",
+      "department": "Information and Communication Technology",
+      "level": null,
+      "levels": [],
+      "durationMonths": null,
+      "description": "SPSS is listed among the courses offered by the college. The specific qualification level and duration are not stated on the programme page.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "american-college-of-science-and-technology:program:5",
+      "institutionId": "american-college-of-science-and-technology",
+      "campusIds": [
+        "american-college-of-science-and-technology:campus:1"
+      ],
+      "name": "SQL Database",
+      "department": "Information and Communication Technology",
+      "level": null,
+      "levels": [],
+      "durationMonths": null,
+      "description": "SQL Database is listed among the college's computing courses. The specific qualification level and duration are not stated on the programme page.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "american-college-of-science-and-technology:program:6",
+      "institutionId": "american-college-of-science-and-technology",
+      "campusIds": [
+        "american-college-of-science-and-technology:campus:1"
+      ],
+      "name": "Mobile System",
+      "department": "Information and Communication Technology",
+      "level": null,
+      "levels": [],
+      "durationMonths": null,
+      "description": "Mobile System is listed among the college's programmes, with a stated focus on creating mobile systems. The specific qualification level and duration are not stated.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "american-college-of-science-and-technology:program:7",
+      "institutionId": "american-college-of-science-and-technology",
+      "campusIds": [
+        "american-college-of-science-and-technology:campus:1"
+      ],
+      "name": "Cyber Security",
+      "department": "Information and Communication Technology",
+      "level": null,
+      "levels": [],
+      "durationMonths": null,
+      "description": "Cyber Security is listed among the college's programmes. The specific qualification level and duration are not stated on the programme page.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "american-college-of-science-and-technology:program:8",
+      "institutionId": "american-college-of-science-and-technology",
+      "campusIds": [
+        "american-college-of-science-and-technology:campus:1"
+      ],
+      "name": "Graphic Design and Multimedia Technology",
+      "department": "Graphic Design and Multimedia Technology",
+      "level": null,
+      "levels": [],
+      "durationMonths": null,
+      "description": "Graphic Design and Multimedia Technology is listed among the college's programmes. The specific qualification level and duration are not stated on the programme page.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "american-college-of-science-and-technology:program:9",
+      "institutionId": "american-college-of-science-and-technology",
+      "campusIds": [
+        "american-college-of-science-and-technology:campus:1"
+      ],
+      "name": "Sage",
+      "department": "Information and Communication Technology",
+      "level": "Certificate",
+      "levels": [
+        "Certificate"
+      ],
+      "durationMonths": null,
+      "description": "The college's homepage advertises a Sage Certificate. The precise course content and duration are not specified in the available programme description.",
+      "entryRuleIds": []
+    }
+  ],
+  "entryRules": [],
+  "fees": [],
+  "sources": [
+    {
+      "id": "american-college-of-science-and-technology:source:1",
+      "institutionId": "american-college-of-science-and-technology",
+      "type": "Official institutional website and programme information",
+      "url": "https://acosatsl.com/",
+      "checkedAt": "2026-12-01",
+      "confidence": "High"
+    },
+    {
+      "id": "american-college-of-science-and-technology:source:2",
+      "institutionId": "american-college-of-science-and-technology",
+      "type": "Official accreditation and registration information",
+      "url": "https://acosatsl.com/accreditation",
+      "checkedAt": "2026-12-01",
+      "confidence": "High"
+    },
+    {
+      "id": "american-college-of-science-and-technology:source:3",
+      "institutionId": "american-college-of-science-and-technology",
+      "type": "Official programme listing",
+      "url": "https://acosatsl.com/college-of-science-and-technology-programs",
+      "checkedAt": "2026-12-01",
+      "confidence": "High"
+    },
+    {
+      "id": "american-college-of-science-and-technology:source:4",
+      "institutionId": "american-college-of-science-and-technology",
+      "type": "Official admissions and application instructions",
+      "url": "https://acosatsl.com/how-to-apply",
+      "checkedAt": "2026-12-01",
+      "confidence": "High"
+    },
+    {
+      "id": "american-college-of-science-and-technology:source:5",
+      "institutionId": "american-college-of-science-and-technology",
+      "type": "Tertiary Education Commission institutional listing",
+      "url": "https://slobserver.org/wp-content/Library/220414%20TEC%20-%20List%20of%20registered%20tertiary%20education%20institutions.pdf#page=4",
+      "checkedAt": "2026-12-01",
+      "confidence": "Medium"
+    },
+    {
+      "id": "american-college-of-science-and-technology:source:6",
+      "institutionId": "american-college-of-science-and-technology",
+      "type": "Official institutional background and qualification information",
+      "url": "https://acosatsl.com/college-of-science-and-technology-about-us",
+      "checkedAt": "2026-12-01",
+      "confidence": "High"
+    }
+  ],
+  "verification": {
+    "status": "partially_verified",
+    "checkedAt": "2026-12-01",
+    "sourceIds": [
+      "american-college-of-science-and-technology:source:1",
+      "american-college-of-science-and-technology:source:2",
+      "american-college-of-science-and-technology:source:3",
+      "american-college-of-science-and-technology:source:4",
+      "american-college-of-science-and-technology:source:5",
+      "american-college-of-science-and-technology:source:6"
+    ]
+  }
+}
