@@ -1,0 +1,142 @@
+{
+  "id": "barmin-modern-progressive-college",
+  "name": "Barmin Modern Progressive College",
+  "slug": "barmin-modern-progressive-college",
+  "type": "Private",
+  "category": "TVET and Teacher Education",
+  "description": "Barmin Modern Progressive College (BaMPCo) is a private technical and vocational education institution located in Kamakwie, Karene District, Sierra Leone. It is listed in the 2026 published accreditation directory with programme areas covering Humanities, Business, Technology and Teacher Education.",
+  "about": "Barmin Modern Progressive College is a private institution associated with Madam Amie Kamara. Public institutional listings describe its work as providing education and training opportunities in communities that have limited access to educational services. The 2026 published TVET accreditation listing records the college in Kamakwie and identifies several programme areas and qualification levels.",
+  "location": "Masongbo Town, Kamakwie, Karene District, Sierra Leone",
+  "established": null,
+  "studentPopulation": null,
+  "campusIds": [
+    "barmin-modern-progressive-college:campus:1"
+  ],
+  "parentInstitutionId": null,
+  "parentInstitutionName": null,
+  "awardingBodyId": null,
+  "awardingBodyName": null,
+  "contact": {
+    "email": null,
+    "phone": "+232 76 489929",
+    "website": null
+  },
+  "levels": [
+    "National Vocational Certificate (NVC)",
+    "National Technical Certificate (NTC)",
+    "Diploma",
+    "Teacher Certificate (TC)",
+    "Higher Teacher Certificate (HTC)"
+  ],
+  "departments": [
+    "Humanities",
+    "Business",
+    "Technology",
+    "Teacher Education"
+  ],
+  "tags": [
+    "Private College",
+    "TVET",
+    "Technical Education",
+    "Vocational Training",
+    "Humanities",
+    "Business",
+    "Technology",
+    "Teacher Education",
+    "Kamakwie",
+    "Karene District",
+    "Skills Development"
+  ],
+  "facilities": [],
+  "applicationProcess": [
+    {
+      "step": 1,
+      "title": "Contact the College",
+      "description": "Contact the college using its published telephone number or Facebook page to request current admission information."
+    },
+    {
+      "step": 2,
+      "title": "Request Programme Details",
+      "description": "Ask for the available programmes, qualification levels, admission requirements, duration and application deadlines."
+    },
+    {
+      "step": 3,
+      "title": "Obtain an Application Form",
+      "description": "Request the current application form and instructions directly from the college."
+    },
+    {
+      "step": 4,
+      "title": "Submit the Application",
+      "description": "Complete and submit the application according to the college's instructions."
+    },
+    {
+      "step": 5,
+      "title": "Confirm Admission",
+      "description": "Confirm admission, registration, fees and the approved qualification with the college before making payment."
+    }
+  ],
+  "requiredDocuments": [],
+  "accreditationStatus": "The 2026 published list of institutions granted accreditation for TVET programmes identifies Barmin Modern Progressive College (BaMPCo) in Kamakwie, Karene District. It records accreditation year 2020 and programme areas in Humanities, Business, Technology and Teacher Education. Listed qualification levels include NVC, NTC, Diploma, TC and HTC. The source is a third-party-hosted copy of the accreditation list; current programme-specific approval should be confirmed with the relevant national regulatory authority.",
+  "lastVerifiedAt": "2026-12-01",
+  "admissionCycle": null,
+  "warnings": [
+    "The 2026 accreditation listing records broad programme areas and qualification levels, but does not provide verified individual programme titles. The programs array is therefore left empty rather than inventing courses.",
+    "The address is reported as Masongbo Town, Kamakwie, Karene District. The directory also displays Wilberforce as its page location, so the precise campus address should be confirmed directly.",
+    "The published telephone number comes from a third-party school directory and has not been independently confirmed.",
+    "No official institutional website or verified institutional email address was located.",
+    "The accreditation year shown in the published list is 2020; this does not by itself confirm the current approval status of every programme.",
+    "No reliable information was found for student population, establishment year, tuition fees, programme duration, entry requirements or current admission cycle."
+  ],
+  "campuses": [
+    {
+      "id": "barmin-modern-progressive-college:campus:1",
+      "institutionId": "barmin-modern-progressive-college",
+      "name": "Kamakwie Campus",
+      "address": "Masongbo Town, Kamakwie, Karene District, Sierra Leone",
+      "district": "Karene",
+      "region": "North West Province",
+      "sourceIds": [
+        "barmin-modern-progressive-college:source:1",
+        "barmin-modern-progressive-college:source:2"
+      ]
+    }
+  ],
+  "programs": [],
+  "entryRules": [],
+  "fees": [],
+  "sources": [
+    {
+      "id": "barmin-modern-progressive-college:source:1",
+      "institutionId": "barmin-modern-progressive-college",
+      "type": "Published 2026 TVET accreditation list",
+      "url": "https://www.scribd.com/document/1075602457/Updated-List-of-Accredited-Institutions-2026",
+      "checkedAt": "2026-12-01",
+      "confidence": "Medium"
+    },
+    {
+      "id": "barmin-modern-progressive-college:source:2",
+      "institutionId": "barmin-modern-progressive-college",
+      "type": "Institution directory listing",
+      "url": "https://www.schoolandcollegelistings.com/SL/Wilberforce/2076573452572949/Barmin-Modern-Progressive-College%2C-Kamakwie",
+      "checkedAt": "2026-12-01",
+      "confidence": "Medium"
+    },
+    {
+      "id": "barmin-modern-progressive-college:source:3",
+      "institutionId": "barmin-modern-progressive-college",
+      "type": "Community college and skills development report",
+      "url": "https://www.slideshare.net/slideshow/report12-final-2pdf/257131202",
+      "checkedAt": "2026-12-01",
+      "confidence": "Low"
+    }
+  ],
+  "verification": {
+    "status": "partially_verified",
+    "checkedAt": "2026-12-01",
+    "sourceIds": [
+      "barmin-modern-progressive-college:source:1",
+      "barmin-modern-progressive-college:source:2",
+      "barmin-modern-progressive-college:source:3"
+    ]
+  }
+}
