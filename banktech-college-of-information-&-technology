@@ -1,0 +1,496 @@
+{
+  "id": "banktec-college-of-information-and-technology",
+  "name": "Banktec College of Information & Technology",
+  "slug": "banktec-college-of-information-and-technology",
+  "type": "Private",
+  "category": "TVET",
+  "description": "Banktec College of Information & Technology is a tertiary and technical training institution in Freetown, Sierra Leone. It offers training in information technology, computer science, management, accounting and professional technology certifications.",
+  "about": "Banktec College developed from Banktec Systems, a consulting and technology solutions company. Its published institutional information describes training in IT, accounting and management, alongside professional certification courses and practical technology training. The college has appeared in Sierra Leone tertiary education registration listings.",
+  "location": "147 & 152 Circular Road, Freetown, Western Area Urban District, Sierra Leone",
+  "established": null,
+  "studentPopulation": null,
+  "campusIds": [
+    "banktec-college-of-information-and-technology:campus:1"
+  ],
+  "parentInstitutionId": null,
+  "parentInstitutionName": "Banktec Systems Inc. (related organisation; formal ownership relationship not independently confirmed)",
+  "awardingBodyId": null,
+  "awardingBodyName": null,
+  "contact": {
+    "email": "sloffice@banktec.com",
+    "phone": "+232 78 300981 / +232 88 432678",
+    "website": "https://banktecsystems.wixsite.com/banktec/industries"
+  },
+  "levels": [
+    "Certificate",
+    "Diploma",
+    "Higher National Diploma"
+  ],
+  "departments": [
+    "Information Technology",
+    "Computer Science",
+    "Management",
+    "Accounting and Finance",
+    "Human Resource Management",
+    "Business Administration"
+  ],
+  "tags": [
+    "Private College",
+    "TVET",
+    "Information Technology",
+    "Computer Science",
+    "Accounting",
+    "Management",
+    "Professional Certifications",
+    "Computer Networking",
+    "Software Development",
+    "Business Administration"
+  ],
+  "facilities": [],
+  "applicationProcess": [
+    {
+      "step": 1,
+      "title": "Contact the College",
+      "description": "Contact Banktec College using its published email address or telephone numbers to request current admission information and available programmes."
+    },
+    {
+      "step": 2,
+      "title": "Request an Application Form",
+      "description": "The college's published course website indicates that applicants can download an application form."
+    },
+    {
+      "step": 3,
+      "title": "Submit the Application",
+      "description": "Submit the completed application form using the contact instructions provided by the college."
+    },
+    {
+      "step": 4,
+      "title": "Confirm Admission Requirements",
+      "description": "Confirm the current entry requirements, programme duration, fees and registration dates directly with the college."
+    }
+  ],
+  "requiredDocuments": [],
+  "accreditationStatus": "A 2022 copy of the Tertiary Education Commission's registered-institutions list records Banktec College of Information & Technology at 147 and 152 Circular Road, Freetown, with certificate and diploma qualifications for courses accredited by NCTVA and registered by TEC. A separate 2026 TVET accreditation listing identifies Banktec Institute of TVET at the same Circular Road addresses, with Business Management, Technology and Humanities programme areas and NTC and Diploma levels. The precise current institutional name and status should be confirmed with TEC and the relevant accreditation authority.",
+  "lastVerifiedAt": "2026-12-01",
+  "admissionCycle": null,
+  "warnings": [
+    "The institution appears under slightly different names in published records: Banktec College of Information & Technology and Banktec Institute of TVET. Their exact current legal or registration relationship has not been independently confirmed.",
+    "The Circular Road address is supported by the TEC registration-list copy and the institution's published Banktec Systems page. A separate course website lists 14 Small Waterloo Street, Freetown; applicants should confirm the current teaching and admissions address before visiting.",
+    "The programme list includes courses published on the institution's own pages. Current availability and approval of each individual course have not been independently verified.",
+    "The institution's published materials list professional certification training, but the external certification-awarding arrangements for each course have not been independently confirmed.",
+    "No reliable current student population, establishment year, tuition fees, admission cycle or detailed entry requirements were found."
+  ],
+  "campuses": [
+    {
+      "id": "banktec-college-of-information-and-technology:campus:1",
+      "institutionId": "banktec-college-of-information-and-technology",
+      "name": "Freetown Campus",
+      "address": "147 & 152 Circular Road, Freetown, Sierra Leone",
+      "district": "Western Area Urban",
+      "region": "Western Area",
+      "sourceIds": [
+        "banktec-college-of-information-and-technology:source:1",
+        "banktec-college-of-information-and-technology:source:2"
+      ]
+    }
+  ],
+  "programs": [
+    {
+      "id": "banktec-college-of-information-and-technology:program:1",
+      "institutionId": "banktec-college-of-information-and-technology",
+      "campusIds": [
+        "banktec-college-of-information-and-technology:campus:1"
+      ],
+      "name": "Diploma in Computer Science",
+      "department": "Information Technology",
+      "level": "Diploma",
+      "levels": [
+        "Diploma"
+      ],
+      "durationMonths": null,
+      "description": "Computer science diploma pathway listed in the college's published institutional information.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "banktec-college-of-information-and-technology:program:2",
+      "institutionId": "banktec-college-of-information-and-technology",
+      "campusIds": [
+        "banktec-college-of-information-and-technology:campus:1"
+      ],
+      "name": "Higher National Diploma in Computer Science",
+      "department": "Information Technology",
+      "level": "Higher National Diploma",
+      "levels": [
+        "Higher National Diploma"
+      ],
+      "durationMonths": null,
+      "description": "Higher National Diploma pathway in Computer Science listed in the college's published institutional information.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "banktec-college-of-information-and-technology:program:3",
+      "institutionId": "banktec-college-of-information-and-technology",
+      "campusIds": [
+        "banktec-college-of-information-and-technology:campus:1"
+      ],
+      "name": "Human Resource Management",
+      "department": "Management",
+      "level": "Certificate, Diploma and Higher National Diploma",
+      "levels": [
+        "Certificate",
+        "Diploma",
+        "Higher National Diploma"
+      ],
+      "durationMonths": null,
+      "description": "Management programme listed with certificate, diploma and higher national diploma pathways.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "banktec-college-of-information-and-technology:program:4",
+      "institutionId": "banktec-college-of-information-and-technology",
+      "campusIds": [
+        "banktec-college-of-information-and-technology:campus:1"
+      ],
+      "name": "Accounting and Finance",
+      "department": "Accounting and Finance",
+      "level": "Certificate, Diploma and Higher National Diploma",
+      "levels": [
+        "Certificate",
+        "Diploma",
+        "Higher National Diploma"
+      ],
+      "durationMonths": null,
+      "description": "Accounting and Finance programme listed with certificate, diploma and higher national diploma pathways.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "banktec-college-of-information-and-technology:program:5",
+      "institutionId": "banktec-college-of-information-and-technology",
+      "campusIds": [
+        "banktec-college-of-information-and-technology:campus:1"
+      ],
+      "name": "Business Administration",
+      "department": "Management",
+      "level": "Certificate, Diploma and Higher National Diploma",
+      "levels": [
+        "Certificate",
+        "Diploma",
+        "Higher National Diploma"
+      ],
+      "durationMonths": null,
+      "description": "Business Administration programme listed with certificate, diploma and higher national diploma pathways.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "banktec-college-of-information-and-technology:program:6",
+      "institutionId": "banktec-college-of-information-and-technology",
+      "campusIds": [
+        "banktec-college-of-information-and-technology:campus:1"
+      ],
+      "name": "A+ Certification Training",
+      "department": "Information Technology",
+      "level": "Professional Certification",
+      "levels": [
+        "Professional Certification"
+      ],
+      "durationMonths": null,
+      "description": "Computer support and technical certification training listed in the college's published IT course information.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "banktec-college-of-information-and-technology:program:7",
+      "institutionId": "banktec-college-of-information-and-technology",
+      "campusIds": [
+        "banktec-college-of-information-and-technology:campus:1"
+      ],
+      "name": "N+ Certification Training",
+      "department": "Information Technology",
+      "level": "Professional Certification",
+      "levels": [
+        "Professional Certification"
+      ],
+      "durationMonths": null,
+      "description": "Networking certification training listed in the college's published IT course information.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "banktec-college-of-information-and-technology:program:8",
+      "institutionId": "banktec-college-of-information-and-technology",
+      "campusIds": [
+        "banktec-college-of-information-and-technology:campus:1"
+      ],
+      "name": "Security+ Certification Training",
+      "department": "Information Technology",
+      "level": "Professional Certification",
+      "levels": [
+        "Professional Certification"
+      ],
+      "durationMonths": null,
+      "description": "Information security certification training listed in the college's published IT course information.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "banktec-college-of-information-and-technology:program:9",
+      "institutionId": "banktec-college-of-information-and-technology",
+      "campusIds": [
+        "banktec-college-of-information-and-technology:campus:1"
+      ],
+      "name": "MCSA and MCSE Certification Training",
+      "department": "Information Technology",
+      "level": "Professional Certification",
+      "levels": [
+        "Professional Certification"
+      ],
+      "durationMonths": null,
+      "description": "Microsoft server administration certification training listed in the college's published IT course information.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "banktec-college-of-information-and-technology:program:10",
+      "institutionId": "banktec-college-of-information-and-technology",
+      "campusIds": [
+        "banktec-college-of-information-and-technology:campus:1"
+      ],
+      "name": "CCNA Certification Training",
+      "department": "Information Technology",
+      "level": "Professional Certification",
+      "levels": [
+        "Professional Certification"
+      ],
+      "durationMonths": null,
+      "description": "Cisco networking certification training listed in the college's published IT course information.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "banktec-college-of-information-and-technology:program:11",
+      "institutionId": "banktec-college-of-information-and-technology",
+      "campusIds": [
+        "banktec-college-of-information-and-technology:campus:1"
+      ],
+      "name": "MCDBA and SQL Server Training",
+      "department": "Information Technology",
+      "level": "Professional Certification",
+      "levels": [
+        "Professional Certification"
+      ],
+      "durationMonths": null,
+      "description": "Database administration and SQL Server training listed in the college's published IT course information.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "banktec-college-of-information-and-technology:program:12",
+      "institutionId": "banktec-college-of-information-and-technology",
+      "campusIds": [
+        "banktec-college-of-information-and-technology:campus:1"
+      ],
+      "name": "Web Development",
+      "department": "Information Technology",
+      "level": "Professional and Technical Training",
+      "levels": [
+        "Professional and Technical Training"
+      ],
+      "durationMonths": null,
+      "description": "Web development training covering technologies including HTML5, CSS, JavaScript, Angular, TypeScript, C#, Bootstrap, jQuery, JSON and Firebase.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "banktec-college-of-information-and-technology:program:13",
+      "institutionId": "banktec-college-of-information-and-technology",
+      "campusIds": [
+        "banktec-college-of-information-and-technology:campus:1"
+      ],
+      "name": "Microsoft Office Specialist and Office Expert Certification Training",
+      "department": "Information Technology",
+      "level": "Professional Certification",
+      "levels": [
+        "Professional Certification"
+      ],
+      "durationMonths": null,
+      "description": "Office productivity software training and certification preparation listed on the college's course website.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "banktec-college-of-information-and-technology:program:14",
+      "institutionId": "banktec-college-of-information-and-technology",
+      "campusIds": [
+        "banktec-college-of-information-and-technology:campus:1"
+      ],
+      "name": "Graphic Design",
+      "department": "Information Technology",
+      "level": "Technical Training",
+      "levels": [
+        "Technical Training"
+      ],
+      "durationMonths": null,
+      "description": "Graphic design training listed on the college's course website.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "banktec-college-of-information-and-technology:program:15",
+      "institutionId": "banktec-college-of-information-and-technology",
+      "campusIds": [
+        "banktec-college-of-information-and-technology:campus:1"
+      ],
+      "name": "Hardware Engineering",
+      "department": "Information Technology",
+      "level": "Technical Training",
+      "levels": [
+        "Technical Training"
+      ],
+      "durationMonths": null,
+      "description": "Training in computer maintenance, repair and installation listed on the college's course website.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "banktec-college-of-information-and-technology:program:16",
+      "institutionId": "banktec-college-of-information-and-technology",
+      "campusIds": [
+        "banktec-college-of-information-and-technology:campus:1"
+      ],
+      "name": "Electronics Repair",
+      "department": "Technology",
+      "level": "Technical Training",
+      "levels": [
+        "Technical Training"
+      ],
+      "durationMonths": null,
+      "description": "Electronics repair training listed on the college's course website.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "banktec-college-of-information-and-technology:program:17",
+      "institutionId": "banktec-college-of-information-and-technology",
+      "campusIds": [
+        "banktec-college-of-information-and-technology:campus:1"
+      ],
+      "name": "Electrical Installation",
+      "department": "Technology",
+      "level": "Technical Training",
+      "levels": [
+        "Technical Training"
+      ],
+      "durationMonths": null,
+      "description": "Electrical wiring, installation and maintenance training listed on the college's course website.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "banktec-college-of-information-and-technology:program:18",
+      "institutionId": "banktec-college-of-information-and-technology",
+      "campusIds": [
+        "banktec-college-of-information-and-technology:campus:1"
+      ],
+      "name": "Architectural Design and Plan Drawing",
+      "department": "Technology",
+      "level": "Technical Training",
+      "levels": [
+        "Technical Training"
+      ],
+      "durationMonths": null,
+      "description": "Architectural design and plan drawing training listed on the college's course website.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "banktec-college-of-information-and-technology:program:19",
+      "institutionId": "banktec-college-of-information-and-technology",
+      "campusIds": [
+        "banktec-college-of-information-and-technology:campus:1"
+      ],
+      "name": "Building and Construction",
+      "department": "Technology",
+      "level": "Technical Training",
+      "levels": [
+        "Technical Training"
+      ],
+      "durationMonths": null,
+      "description": "Building and construction training listed on the college's course website.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "banktec-college-of-information-and-technology:program:20",
+      "institutionId": "banktec-college-of-information-and-technology",
+      "campusIds": [
+        "banktec-college-of-information-and-technology:campus:1"
+      ],
+      "name": "Surveying",
+      "department": "Technology",
+      "level": "Technical Training",
+      "levels": [
+        "Technical Training"
+      ],
+      "durationMonths": null,
+      "description": "Surveying training listed on the college's course website.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "banktec-college-of-information-and-technology:program:21",
+      "institutionId": "banktec-college-of-information-and-technology",
+      "campusIds": [
+        "banktec-college-of-information-and-technology:campus:1"
+      ],
+      "name": "Welding Engineering",
+      "department": "Technology",
+      "level": "Technical Training",
+      "levels": [
+        "Technical Training"
+      ],
+      "durationMonths": null,
+      "description": "Welding engineering training listed on the college's course website.",
+      "entryRuleIds": []
+    }
+  ],
+  "entryRules": [],
+  "fees": [],
+  "sources": [
+    {
+      "id": "banktec-college-of-information-and-technology:source:1",
+      "institutionId": "banktec-college-of-information-and-technology",
+      "type": "Institutional website",
+      "url": "https://banktecsystems.wixsite.com/banktec/industries",
+      "checkedAt": "2026-12-01",
+      "confidence": "Medium"
+    },
+    {
+      "id": "banktec-college-of-information-and-technology:source:2",
+      "institutionId": "banktec-college-of-information-and-technology",
+      "type": "Tertiary Education Commission registered institutions list (copy)",
+      "url": "https://slobserver.org/wp-content/Library/220414%20TEC%20-%20List%20of%20registered%20tertiary%20education%20institutions.pdf#page=3",
+      "checkedAt": "2026-12-01",
+      "confidence": "Medium"
+    },
+    {
+      "id": "banktec-college-of-information-and-technology:source:3",
+      "institutionId": "banktec-college-of-information-and-technology",
+      "type": "Institution course website",
+      "url": "https://bankteccollege.netlify.app/course",
+      "checkedAt": "2026-12-01",
+      "confidence": "Medium"
+    },
+    {
+      "id": "banktec-college-of-information-and-technology:source:4",
+      "institutionId": "banktec-college-of-information-and-technology",
+      "type": "Institution course website - practical training",
+      "url": "https://bankteccollege.netlify.app/academy",
+      "checkedAt": "2026-12-01",
+      "confidence": "Medium"
+    },
+    {
+      "id": "banktec-college-of-information-and-technology:source:5",
+      "institutionId": "banktec-college-of-information-and-technology",
+      "type": "News report summarising TEC registration list",
+      "url": "https://sierraloaded.sl/news/tec-releases-list-registered-institutions-sierra-leone/",
+      "checkedAt": "2026-12-01",
+      "confidence": "Medium"
+    }
+  ],
+  "verification": {
+    "status": "partially_verified",
+    "checkedAt": "2026-12-01",
+    "sourceIds": [
+      "banktec-college-of-information-and-technology:source:1",
+      "banktec-college-of-information-and-technology:source:2",
+      "banktec-college-of-information-and-technology:source:3",
+      "banktec-college-of-information-and-technology:source:4",
+      "banktec-college-of-information-and-technology:source:5"
+    ]
+  }
+}
