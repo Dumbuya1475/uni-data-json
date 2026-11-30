@@ -1,0 +1,600 @@
+{
+  "id": "armed-forces-technical-and-education-college",
+  "name": "Armed Forces Technical and Education College",
+  "slug": "armed-forces-technical-and-education-college",
+  "type": "Public / Military-affiliated",
+  "category": "Technical and Vocational Education and Training (TVET)",
+  "description": "The Armed Forces Technical and Education College (AFTEC) is a technical and vocational tertiary education institution established by the Republic of Sierra Leone Armed Forces (RSLAF). It is located at Wilberforce Barracks in Freetown and provides vocational, technical and professional education for military personnel, their dependants and members of the general public.",
+  "about": "AFTEC was established by the Republic of Sierra Leone Armed Forces to strengthen technical and vocational skills development and provide professional career training. The institution was registered by the Tertiary Education Commission as a certified tertiary education institution in May 2018. Its training areas include engineering, science, technology, business management, humanities and teacher education. Public reports describe programmes in building technology, electrical and electronics, automobile engineering, computer science, business administration, purchasing and supply management, refrigeration and cooling systems, catering, tailoring, motor mechanics, food and beverage production and agriculture. More recent training partnerships have also supported practical skills development in solar and renewable energy systems, welding and fabrication, carpentry, construction, electrical installation, auto mechanics and hospitality.",
+  "location": "Wilberforce Barracks, Freetown, Western Area, Sierra Leone",
+  "established": 2018,
+  "studentPopulation": null,
+  "campusIds": [
+    "armed-forces-technical-and-education-college:campus:1"
+  ],
+  "parentInstitutionId": null,
+  "parentInstitutionName": "Republic of Sierra Leone Armed Forces (RSLAF)",
+  "awardingBodyId": null,
+  "awardingBodyName": null,
+  "contact": {
+    "email": null,
+    "phone": null,
+    "website": "https://www.facebook.com/aftec2017/"
+  },
+  "levels": [
+    "National Vocational Certificate (NVC)",
+    "National Technical Certificate (NTC)",
+    "National Diploma (ND)",
+    "Diploma",
+    "Higher Diploma",
+    "Teacher Certificate (TC)",
+    "Higher Teacher's Certificate (HTP)",
+    "Higher Teacher's Studies (HTS)"
+  ],
+  "departments": [
+    "Engineering",
+    "Science",
+    "Technology",
+    "Business Management",
+    "Humanities",
+    "Teacher Education"
+  ],
+  "tags": [
+    "Military-affiliated Institution",
+    "Technical Education",
+    "Vocational Training",
+    "TVET",
+    "Engineering",
+    "Automobile Engineering",
+    "Electrical and Electronics",
+    "Computer Science",
+    "Business Administration",
+    "Agriculture",
+    "Construction",
+    "Renewable Energy",
+    "Hospitality",
+    "Skills Development"
+  ],
+  "facilities": [],
+  "applicationProcess": [],
+  "requiredDocuments": [],
+  "accreditationStatus": "A 2018 report states that AFTEC was registered by the Tertiary Education Commission (TEC) as a certified tertiary education institution, with a certificate of registration dated 30 May 2018. A TEC institutional listing records AFTEC as offering certificate and diploma programmes accredited by the National Council for Technical, Vocational and Other Academic Awards (NCTVA). A 2026 published accreditation list records AFTEC under Western Area Urban District with TVET programme areas in Engineering, Science, Technology, Business Management, Humanities and Teacher Education, and qualification levels including NVC, NTC, Diploma, Higher Diploma and teacher education awards. Current programme-specific accreditation should be confirmed with the relevant authorities.",
+  "lastVerifiedAt": "2026-12-01",
+  "admissionCycle": null,
+  "warnings": [
+    "AFTEC operates within the Wilberforce Barracks military setting. Visitors and applicants may be subject to military access and security procedures.",
+    "The institution's establishment and initial registration are documented in reports from 2018. Current operational and accreditation status should be confirmed with the relevant authorities.",
+    "The published programme lists come from reports issued in different years. They do not establish that every listed programme is currently accepting students.",
+    "The 2026 accreditation list was located on a third-party document-hosting platform rather than an official government website.",
+    "The Facebook page is listed as the institution's web presence, but a dedicated official website, email address and telephone number could not be verified.",
+    "Tuition fees, admission dates, application procedures, required documents, programme durations and specific entry requirements could not be verified.",
+    "Some skills training activities are delivered through partnerships and short-term projects. These should not automatically be treated as permanent college programmes."
+  ],
+  "campuses": [
+    {
+      "id": "armed-forces-technical-and-education-college:campus:1",
+      "institutionId": "armed-forces-technical-and-education-college",
+      "name": "Wilberforce Barracks Campus",
+      "address": "Wilberforce Barracks, Freetown, Sierra Leone",
+      "district": "Western Area Urban",
+      "region": "Western Area",
+      "sourceIds": [
+        "armed-forces-technical-and-education-college:source:1",
+        "armed-forces-technical-and-education-college:source:2",
+        "armed-forces-technical-and-education-college:source:3"
+      ]
+    }
+  ],
+  "programs": [
+    {
+      "id": "armed-forces-technical-and-education-college:program:1",
+      "institutionId": "armed-forces-technical-and-education-college",
+      "campusIds": [
+        "armed-forces-technical-and-education-college:campus:1"
+      ],
+      "name": "Masonry",
+      "department": "Engineering",
+      "level": "National Vocational Certificate (NVC)",
+      "levels": [
+        "National Vocational Certificate (NVC)"
+      ],
+      "durationMonths": null,
+      "description": "Masonry was listed among the vocational training courses planned for AFTEC's initial programme offerings.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "armed-forces-technical-and-education-college:program:2",
+      "institutionId": "armed-forces-technical-and-education-college",
+      "campusIds": [
+        "armed-forces-technical-and-education-college:campus:1"
+      ],
+      "name": "Carpentry",
+      "department": "Engineering",
+      "level": "National Vocational Certificate (NVC)",
+      "levels": [
+        "National Vocational Certificate (NVC)"
+      ],
+      "durationMonths": null,
+      "description": "Carpentry was included in the college's reported vocational training areas and has also appeared in more recent practical skills training initiatives.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "armed-forces-technical-and-education-college:program:3",
+      "institutionId": "armed-forces-technical-and-education-college",
+      "campusIds": [
+        "armed-forces-technical-and-education-college:campus:1"
+      ],
+      "name": "Metal Work and Welding",
+      "department": "Engineering",
+      "level": "National Vocational Certificate (NVC)",
+      "levels": [
+        "National Vocational Certificate (NVC)"
+      ],
+      "durationMonths": null,
+      "description": "Metal work and welding were identified among the college's vocational training areas. Welding and fabrication have also featured in more recent skills training activities.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "armed-forces-technical-and-education-college:program:4",
+      "institutionId": "armed-forces-technical-and-education-college",
+      "campusIds": [
+        "armed-forces-technical-and-education-college:campus:1"
+      ],
+      "name": "Tailoring and Fashion Design",
+      "department": "Humanities",
+      "level": "National Vocational Certificate (NVC)",
+      "levels": [
+        "National Vocational Certificate (NVC)"
+      ],
+      "durationMonths": null,
+      "description": "Tailoring and fashion-related training were listed among the vocational courses planned for the college.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "armed-forces-technical-and-education-college:program:5",
+      "institutionId": "armed-forces-technical-and-education-college",
+      "campusIds": [
+        "armed-forces-technical-and-education-college:campus:1"
+      ],
+      "name": "Refrigeration and Cooling Systems",
+      "department": "Engineering",
+      "level": "National Vocational Certificate (NVC)",
+      "levels": [
+        "National Vocational Certificate (NVC)"
+      ],
+      "durationMonths": null,
+      "description": "Refrigeration and cooling systems were listed among the college's planned vocational training areas.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "armed-forces-technical-and-education-college:program:6",
+      "institutionId": "armed-forces-technical-and-education-college",
+      "campusIds": [
+        "armed-forces-technical-and-education-college:campus:1"
+      ],
+      "name": "Business Studies",
+      "department": "Business Management",
+      "level": "National Technical Certificate (NTC)",
+      "levels": [
+        "National Technical Certificate (NTC)"
+      ],
+      "durationMonths": null,
+      "description": "Business Studies was listed among the technical certificate programme areas announced for the college.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "armed-forces-technical-and-education-college:program:7",
+      "institutionId": "armed-forces-technical-and-education-college",
+      "campusIds": [
+        "armed-forces-technical-and-education-college:campus:1"
+      ],
+      "name": "Catering",
+      "department": "Humanities",
+      "level": "National Technical Certificate (NTC)",
+      "levels": [
+        "National Technical Certificate (NTC)"
+      ],
+      "durationMonths": null,
+      "description": "Catering was identified among the technical and vocational training areas announced for AFTEC.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "armed-forces-technical-and-education-college:program:8",
+      "institutionId": "armed-forces-technical-and-education-college",
+      "campusIds": [
+        "armed-forces-technical-and-education-college:campus:1"
+      ],
+      "name": "Computer Science",
+      "department": "Technology",
+      "level": "National Technical Certificate (NTC)",
+      "levels": [
+        "National Technical Certificate (NTC)"
+      ],
+      "durationMonths": null,
+      "description": "Computer Science was listed among the technical certificate programme areas planned for the college.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "armed-forces-technical-and-education-college:program:9",
+      "institutionId": "armed-forces-technical-and-education-college",
+      "campusIds": [
+        "armed-forces-technical-and-education-college:campus:1"
+      ],
+      "name": "Automobile Technology",
+      "department": "Engineering",
+      "level": "National Technical Certificate (NTC)",
+      "levels": [
+        "National Technical Certificate (NTC)"
+      ],
+      "durationMonths": null,
+      "description": "Automobile Technology was listed among the college's technical certificate programme areas. Related practical training has included auto mechanics.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "armed-forces-technical-and-education-college:program:10",
+      "institutionId": "armed-forces-technical-and-education-college",
+      "campusIds": [
+        "armed-forces-technical-and-education-college:campus:1"
+      ],
+      "name": "Building Technology",
+      "department": "Engineering",
+      "level": "National Technical Certificate (NTC)",
+      "levels": [
+        "National Technical Certificate (NTC)"
+      ],
+      "durationMonths": null,
+      "description": "Building Technology was included among the technical programmes identified for the college.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "armed-forces-technical-and-education-college:program:11",
+      "institutionId": "armed-forces-technical-and-education-college",
+      "campusIds": [
+        "armed-forces-technical-and-education-college:campus:1"
+      ],
+      "name": "Electrical and Electronics Technology",
+      "department": "Engineering",
+      "level": "National Technical Certificate (NTC)",
+      "levels": [
+        "National Technical Certificate (NTC)"
+      ],
+      "durationMonths": null,
+      "description": "Electrical and Electronics Technology was listed among the college's technical certificate programme areas. Electrical installation has also featured in recent skills training initiatives.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "armed-forces-technical-and-education-college:program:12",
+      "institutionId": "armed-forces-technical-and-education-college",
+      "campusIds": [
+        "armed-forces-technical-and-education-college:campus:1"
+      ],
+      "name": "Mechanical Technology",
+      "department": "Engineering",
+      "level": "National Technical Certificate (NTC)",
+      "levels": [
+        "National Technical Certificate (NTC)"
+      ],
+      "durationMonths": null,
+      "description": "Mechanical Technology was listed among the technical certificate programme areas planned for AFTEC.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "armed-forces-technical-and-education-college:program:13",
+      "institutionId": "armed-forces-technical-and-education-college",
+      "campusIds": [
+        "armed-forces-technical-and-education-college:campus:1"
+      ],
+      "name": "Fashion and Designing",
+      "department": "Humanities",
+      "level": "National Technical Certificate (NTC)",
+      "levels": [
+        "National Technical Certificate (NTC)"
+      ],
+      "durationMonths": null,
+      "description": "Fashion and Designing was listed among the technical certificate programme areas announced for the college.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "armed-forces-technical-and-education-college:program:14",
+      "institutionId": "armed-forces-technical-and-education-college",
+      "campusIds": [
+        "armed-forces-technical-and-education-college:campus:1"
+      ],
+      "name": "Business Administration",
+      "department": "Business Management",
+      "level": "National Diploma (ND)",
+      "levels": [
+        "National Diploma (ND)"
+      ],
+      "durationMonths": null,
+      "description": "Business Administration was listed among the National Diploma programme areas reported for AFTEC.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "armed-forces-technical-and-education-college:program:15",
+      "institutionId": "armed-forces-technical-and-education-college",
+      "campusIds": [
+        "armed-forces-technical-and-education-college:campus:1"
+      ],
+      "name": "Electrical and Electronics Engineering",
+      "department": "Engineering",
+      "level": "National Diploma (ND)",
+      "levels": [
+        "National Diploma (ND)"
+      ],
+      "durationMonths": null,
+      "description": "Electrical and Electronics Engineering was listed among the National Diploma programme areas reported for AFTEC.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "armed-forces-technical-and-education-college:program:16",
+      "institutionId": "armed-forces-technical-and-education-college",
+      "campusIds": [
+        "armed-forces-technical-and-education-college:campus:1"
+      ],
+      "name": "Accounting and Finance",
+      "department": "Business Management",
+      "level": "National Diploma (ND)",
+      "levels": [
+        "National Diploma (ND)"
+      ],
+      "durationMonths": null,
+      "description": "Accounting and Finance was listed among the National Diploma programme areas reported for AFTEC.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "armed-forces-technical-and-education-college:program:17",
+      "institutionId": "armed-forces-technical-and-education-college",
+      "campusIds": [
+        "armed-forces-technical-and-education-college:campus:1"
+      ],
+      "name": "Food and Beverage Production",
+      "department": "Humanities",
+      "level": "National Diploma (ND)",
+      "levels": [
+        "National Diploma (ND)"
+      ],
+      "durationMonths": null,
+      "description": "Food and Beverage Production was listed among the National Diploma programme areas reported for AFTEC.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "armed-forces-technical-and-education-college:program:18",
+      "institutionId": "armed-forces-technical-and-education-college",
+      "campusIds": [
+        "armed-forces-technical-and-education-college:campus:1"
+      ],
+      "name": "Software Programmes",
+      "department": "Technology",
+      "level": "National Diploma (ND)",
+      "levels": [
+        "National Diploma (ND)"
+      ],
+      "durationMonths": null,
+      "description": "Software programmes were included among the National Diploma course areas reported for AFTEC. The exact programme title was not specified in the report.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "armed-forces-technical-and-education-college:program:19",
+      "institutionId": "armed-forces-technical-and-education-college",
+      "campusIds": [
+        "armed-forces-technical-and-education-college:campus:1"
+      ],
+      "name": "Computer Hardware Engineering",
+      "department": "Technology",
+      "level": "National Diploma (ND)",
+      "levels": [
+        "National Diploma (ND)"
+      ],
+      "durationMonths": null,
+      "description": "Computer Hardware Engineering was listed among the National Diploma programme areas reported for AFTEC.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "armed-forces-technical-and-education-college:program:20",
+      "institutionId": "armed-forces-technical-and-education-college",
+      "campusIds": [
+        "armed-forces-technical-and-education-college:campus:1"
+      ],
+      "name": "Mechanical Engineering",
+      "department": "Engineering",
+      "level": "National Diploma (ND)",
+      "levels": [
+        "National Diploma (ND)"
+      ],
+      "durationMonths": null,
+      "description": "Mechanical Engineering was listed among the National Diploma programme areas reported for AFTEC.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "armed-forces-technical-and-education-college:program:21",
+      "institutionId": "armed-forces-technical-and-education-college",
+      "campusIds": [
+        "armed-forces-technical-and-education-college:campus:1"
+      ],
+      "name": "Building and Civil Engineering",
+      "department": "Engineering",
+      "level": "National Diploma (ND)",
+      "levels": [
+        "National Diploma (ND)"
+      ],
+      "durationMonths": null,
+      "description": "Building and Civil Engineering was listed among the National Diploma programme areas reported for AFTEC.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "armed-forces-technical-and-education-college:program:22",
+      "institutionId": "armed-forces-technical-and-education-college",
+      "campusIds": [
+        "armed-forces-technical-and-education-college:campus:1"
+      ],
+      "name": "Automobile Engineering",
+      "department": "Engineering",
+      "level": "National Diploma (ND)",
+      "levels": [
+        "National Diploma (ND)"
+      ],
+      "durationMonths": null,
+      "description": "Automobile Engineering was listed among the National Diploma programme areas reported for AFTEC.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "armed-forces-technical-and-education-college:program:23",
+      "institutionId": "armed-forces-technical-and-education-college",
+      "campusIds": [
+        "armed-forces-technical-and-education-college:campus:1"
+      ],
+      "name": "Nursing",
+      "department": "Humanities",
+      "level": "Diploma",
+      "levels": [
+        "Diploma"
+      ],
+      "durationMonths": null,
+      "description": "Nursing was mentioned among the diploma course areas in a report describing AFTEC's planned programme offerings. Current availability and approval by the relevant health-professional regulators have not been confirmed.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "armed-forces-technical-and-education-college:program:24",
+      "institutionId": "armed-forces-technical-and-education-college",
+      "campusIds": [
+        "armed-forces-technical-and-education-college:campus:1"
+      ],
+      "name": "Agriculture",
+      "department": "Science",
+      "level": null,
+      "levels": [],
+      "durationMonths": null,
+      "description": "Agriculture was identified as part of the college's broader technical and vocational curriculum. The specific qualification level was not stated in the available report.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "armed-forces-technical-and-education-college:program:25",
+      "institutionId": "armed-forces-technical-and-education-college",
+      "campusIds": [
+        "armed-forces-technical-and-education-college:campus:1"
+      ],
+      "name": "Solar and Renewable Energy Systems",
+      "department": "Engineering",
+      "level": "Short Course",
+      "levels": [
+        "Short Course"
+      ],
+      "durationMonths": 6,
+      "description": "Solar and renewable energy systems training has been delivered through a UNDP-supported skills initiative in partnership with AFTEC. The reported training programme ran for six months and should not be assumed to be a permanent academic programme.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "armed-forces-technical-and-education-college:program:26",
+      "institutionId": "armed-forces-technical-and-education-college",
+      "campusIds": [
+        "armed-forces-technical-and-education-college:campus:1"
+      ],
+      "name": "Electrical Installation",
+      "department": "Engineering",
+      "level": "Short Course",
+      "levels": [
+        "Short Course"
+      ],
+      "durationMonths": null,
+      "description": "Electrical installation has been included in practical skills training supported through partnerships and vocational training initiatives.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "armed-forces-technical-and-education-college:program:27",
+      "institutionId": "armed-forces-technical-and-education-college",
+      "campusIds": [
+        "armed-forces-technical-and-education-college:campus:1"
+      ],
+      "name": "Auto Mechanics",
+      "department": "Engineering",
+      "level": "Short Course",
+      "levels": [
+        "Short Course"
+      ],
+      "durationMonths": null,
+      "description": "Auto mechanics has featured in practical technical skills training initiatives involving AFTEC.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "armed-forces-technical-and-education-college:program:28",
+      "institutionId": "armed-forces-technical-and-education-college",
+      "campusIds": [
+        "armed-forces-technical-and-education-college:campus:1"
+      ],
+      "name": "Hospitality Management",
+      "department": "Humanities",
+      "level": "Short Course",
+      "levels": [
+        "Short Course"
+      ],
+      "durationMonths": null,
+      "description": "Hospitality management has featured in practical vocational skills training activities associated with AFTEC.",
+      "entryRuleIds": []
+    }
+  ],
+  "entryRules": [],
+  "fees": [],
+  "sources": [
+    {
+      "id": "armed-forces-technical-and-education-college:source:1",
+      "institutionId": "armed-forces-technical-and-education-college",
+      "type": "News report on establishment and TEC registration",
+      "url": "https://awokonewspapersl.com/sierra-leone-news-rslaf-opens-tec-voc-institute/",
+      "checkedAt": "2026-12-01",
+      "confidence": "High"
+    },
+    {
+      "id": "armed-forces-technical-and-education-college:source:2",
+      "institutionId": "armed-forces-technical-and-education-college",
+      "type": "News report on technical and vocational curriculum",
+      "url": "https://ayvnews.com/rslaf-establishes-technical-education-college/",
+      "checkedAt": "2026-12-01",
+      "confidence": "Medium"
+    },
+    {
+      "id": "armed-forces-technical-and-education-college:source:3",
+      "institutionId": "armed-forces-technical-and-education-college",
+      "type": "Tertiary Education Commission institutional listing",
+      "url": "https://slobserver.org/wp-content/Library/220414%20TEC%20-%20List%20of%20registered%20tertiary%20education%20institutions.pdf#page=3",
+      "checkedAt": "2026-12-01",
+      "confidence": "Medium"
+    },
+    {
+      "id": "armed-forces-technical-and-education-college:source:4",
+      "institutionId": "armed-forces-technical-and-education-college",
+      "type": "TVET accreditation listing",
+      "url": "https://www.scribd.com/document/1075602457/Updated-List-of-Accredited-Institutions-2026",
+      "checkedAt": "2026-12-01",
+      "confidence": "Medium"
+    },
+    {
+      "id": "armed-forces-technical-and-education-college:source:5",
+      "institutionId": "armed-forces-technical-and-education-college",
+      "type": "UNDP report on skills training partnership",
+      "url": "https://www.undp.org/sierra-leone/news/how-women-sierra-leone-are-gaining-technical-and-market-ready-skills-drive-inclusive-economic-growth",
+      "checkedAt": "2026-12-01",
+      "confidence": "High"
+    },
+    {
+      "id": "armed-forces-technical-and-education-college:source:6",
+      "institutionId": "armed-forces-technical-and-education-college",
+      "type": "Institutional location and business listing",
+      "url": "https://www.facebook.com/aftec2017/",
+      "checkedAt": "2026-12-01",
+      "confidence": "Low"
+    }
+  ],
+  "verification": {
+    "status": "partially_verified",
+    "checkedAt": "2026-12-01",
+    "sourceIds": [
+      "armed-forces-technical-and-education-college:source:1",
+      "armed-forces-technical-and-education-college:source:2",
+      "armed-forces-technical-and-education-college:source:3",
+      "armed-forces-technical-and-education-college:source:4",
+      "armed-forces-technical-and-education-college:source:5",
+      "armed-forces-technical-and-education-college:source:6"
+    ]
+  }
+}
