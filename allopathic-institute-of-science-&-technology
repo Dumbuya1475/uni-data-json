@@ -1,0 +1,100 @@
+{
+  "id": "allopathic-institute-of-science-and-technology",
+  "name": "Allopathic Institute of Science & Technology",
+  "slug": "allopathic-institute-of-science-and-technology",
+  "type": null,
+  "category": "Technical and Vocational Education and Training (TVET)",
+  "description": "Allopathic Institute of Science & Technology is a technical and vocational education institution listed in Sierra Leone's published TVET accreditation records. It is located at 7 Sesay Drive, Black Stone, off 555 Spot, Waterloo, Western Area Rural District, Sierra Leone.",
+  "about": "The Allopathic Institute of Science & Technology appears in a published list of institutions granted accreditation for technical and vocational education and training programmes in Sierra Leone. The listing records the institution under Western Area Rural District, with programme areas covering Business Management, Technology and Humanities. It identifies National Technical Certificate (NTC) and Diploma as the qualification levels and records 2021 as the accreditation year. Specific course titles, current programme availability and institutional history could not be independently verified from an official institutional source.",
+  "location": "7 Sesay Drive, Black Stone, off 555 Spot, Waterloo, Western Area Rural District, Sierra Leone",
+  "established": null,
+  "studentPopulation": null,
+  "campusIds": [
+    "allopathic-institute-of-science-and-technology:campus:1"
+  ],
+  "parentInstitutionId": null,
+  "parentInstitutionName": null,
+  "awardingBodyId": null,
+  "awardingBodyName": null,
+  "contact": {
+    "email": null,
+    "phone": null,
+    "website": null
+  },
+  "levels": [
+    "National Technical Certificate (NTC)",
+    "Diploma"
+  ],
+  "departments": [
+    "Business Management",
+    "Technology",
+    "Humanities"
+  ],
+  "tags": [
+    "TVET",
+    "Technical Education",
+    "Vocational Training",
+    "Business Management",
+    "Technology",
+    "Humanities",
+    "National Technical Certificate",
+    "Diploma",
+    "Skills Development"
+  ],
+  "facilities": [],
+  "applicationProcess": [],
+  "requiredDocuments": [],
+  "accreditationStatus": "A published list of institutions granted accreditation for TVET programmes by the National Council for Technical Vocational and Other Academic Awards identifies Allopathic Institute of Science & Technology in Western Area Rural District. The listing records Business Management, Technology and Humanities as programme areas, NTC and Diploma as qualification levels, and 2021 as the accreditation year. The source located is hosted on Scribd rather than an official government website. Current registration and programme accreditation should therefore be confirmed directly with the relevant regulatory authority.",
+  "lastVerifiedAt": "2026-12-01",
+  "admissionCycle": null,
+  "warnings": [
+    "No official institutional website or verified social media page was identified during this search.",
+    "The institution's location and programme information were found in a published accreditation list hosted on a third-party document platform.",
+    "The accreditation listing records broad programme areas rather than individual course titles. Specific programmes have therefore not been added.",
+    "The 2021 accreditation year is a historical listing and does not independently confirm current accreditation status.",
+    "The institution's establishment year, ownership, student population, contact details and awarding-body arrangements could not be verified.",
+    "Current tuition fees, admission dates, application procedures, required documents, programme durations and entry requirements could not be verified."
+  ],
+  "campuses": [
+    {
+      "id": "allopathic-institute-of-science-and-technology:campus:1",
+      "institutionId": "allopathic-institute-of-science-and-technology",
+      "name": "Waterloo Campus",
+      "address": "7 Sesay Drive, Black Stone, off 555 Spot, Waterloo, Sierra Leone",
+      "district": "Western Area Rural",
+      "region": "Western Area",
+      "sourceIds": [
+        "allopathic-institute-of-science-and-technology:source:1"
+      ]
+    }
+  ],
+  "programs": [],
+  "entryRules": [],
+  "fees": [],
+  "sources": [
+    {
+      "id": "allopathic-institute-of-science-and-technology:source:1",
+      "institutionId": "allopathic-institute-of-science-and-technology",
+      "type": "Published TVET accreditation listing",
+      "url": "https://www.scribd.com/document/1075602457/Updated-List-of-Accredited-Institutions-2026",
+      "checkedAt": "2026-12-01",
+      "confidence": "Medium"
+    },
+    {
+      "id": "allopathic-institute-of-science-and-technology:source:2",
+      "institutionId": "allopathic-institute-of-science-and-technology",
+      "type": "Sierra Leone Ministry of Technical and Higher Education",
+      "url": "https://www.mothe.gov.sl/",
+      "checkedAt": "2026-12-01",
+      "confidence": "Low"
+    }
+  ],
+  "verification": {
+    "status": "partially_verified",
+    "checkedAt": "2026-12-01",
+    "sourceIds": [
+      "allopathic-institute-of-science-and-technology:source:1",
+      "allopathic-institute-of-science-and-technology:source:2"
+    ]
+  }
+}
