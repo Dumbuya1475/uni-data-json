@@ -1,0 +1,244 @@
+Generate one complete university record for my existing universities.json file.
+
+OFFICIAL UNIVERSITY WEBSITE: replace_with_university_name
+
+
+REFERENCE JSON: 
+{
+  "institutions": [
+    {
+      "id": "uniguide-sl",
+      "name": "UniGuide SL",
+      "slug": "uniguide-sl",
+      "type": "Public",
+      "category": "A",
+      "description": "This is a brief",
+      "about": "This is just an about",
+      "location": "Lungi",
+      "established": 2024,
+      "studentPopulation": 140,
+      "campusIds": [
+        "uniguide-sl:campus:1",
+        "uniguide-sl:campus:2"
+      ],
+      "parentInstitutionId": "tech-inspire-sl",
+      "parentInstitutionName": "Tech Inspire SL",
+      "awardingBodyId": "skool-grind",
+      "awardingBodyName": "Skool Grind",
+      "contact": {
+        "email": "info.techinspiresl@gmail.com",
+        "phone": "567890",
+        "website": "https://uniguidesl.com"
+      },
+      "levels": [
+        "certificate",
+        "diploma",
+        "higher national diploma",
+        "masters"
+      ],
+      "departments": [
+        "Depart of ICT",
+        "Department of IOT"
+      ],
+      "tags": [
+        "IT",
+        "IOT",
+        "Tech"
+      ],
+      "facilities": [
+        "Computer Lab",
+        "Restrooms",
+        "Labs"
+      ],
+      "applicationProcess": [
+        {
+          "step": 1,
+          "title": "Process 1",
+          "description": "This is a process 1"
+        },
+        {
+          "step": 2,
+          "title": "Process 2",
+          "description": "This is the process 2"
+        },
+        {
+          "step": 3,
+          "title": "",
+          "description": ""
+        }
+      ],
+      "requiredDocuments": [
+        "ID card",
+        "School leaving testimonial",
+        "passport picture"
+      ],
+      "accreditationStatus": "Accregrated by Skool Grind/Tech Inspire SL",
+      "lastVerifiedAt": "2026-11-19",
+      "admissionCycle": "2025/2026",
+      "warnings": [
+        "This is a warning 1",
+        "Warning 2"
+      ],
+      "campuses": [
+        {
+          "id": "uniguide-sl:campus:1",
+          "institutionId": "uniguide-sl",
+          "name": "Lungi Campus",
+          "address": "12 Lungi Street",
+          "district": "Western Area Urban",
+          "region": "Western Area",
+          "sourceIds": []
+        },
+        {
+          "id": "uniguide-sl:campus:2",
+          "institutionId": "uniguide-sl",
+          "name": "Freetown Campus",
+          "address": "122 Freetown Street",
+          "district": "Port Loko",
+          "region": "Northern",
+          "sourceIds": []
+        }
+      ],
+      "programs": [
+        {
+          "id": "uniguide-sl:program:1",
+          "institutionId": "uniguide-sl",
+          "campusIds": [],
+          "name": "Information Technology",
+          "department": "Depart of ICT",
+          "level": "Masters",
+          "levels": [],
+          "durationMonths": 36,
+          "description": "",
+          "entryRuleIds": []
+        },
+        {
+          "id": "uniguide-sl:program:2",
+          "institutionId": "uniguide-sl",
+          "campusIds": [],
+          "name": "Communication Tech",
+          "department": "Department of IOT",
+          "level": "Diploma",
+          "levels": [],
+          "durationMonths": 6,
+          "description": "",
+          "entryRuleIds": []
+        }
+      ],
+      "entryRules": [
+        {
+          "id": "uniguide-sl:entry-rule:1",
+          "programIds": [],
+          "scope": "level",
+          "level": "Masters",
+          "description": "This is a master program for  requirement 1",
+          "minCredits": "F9",
+          "maxSittings": 2,
+          "requiredSubjects": [
+            {
+              "subject": "English",
+              "minGrade": "B2"
+            }
+          ],
+          "requiredElectiveGroups": [
+            "Mathematics"
+          ],
+          "alternativeRoutes": [
+            "NPSE",
+            "BECE"
+          ],
+          "institutionId": "uniguide-sl",
+          "confidence": "",
+          "sourceIds": []
+        },
+        {
+          "id": "uniguide-sl:entry-rule:2",
+          "programIds": [
+            "uniguide-sl:program:2"
+          ],
+          "scope": "program",
+          "level": "",
+          "description": "This is a description for requirement 2",
+          "minCredits": "C4",
+          "maxSittings": 1,
+          "requiredSubjects": [],
+          "requiredElectiveGroups": [],
+          "alternativeRoutes": [],
+          "institutionId": "uniguide-sl",
+          "confidence": "",
+          "sourceIds": []
+        }
+      ],
+      "fees": [
+        {
+          "id": "uniguide-sl:fee:1",
+          "institutionId": "uniguide-sl",
+          "level": "Higher National Diploma",
+          "type": "Diploma",
+          "amount": 1000,
+          "currency": "SLE",
+          "period": "Per Semester",
+          "confidence": "",
+          "sourceIds": [],
+          "lastVerifiedAt": "",
+          "admissionCycle": ""
+        },
+        {
+          "id": "uniguide-sl:fee:2",
+          "institutionId": "uniguide-sl",
+          "level": "Other",
+          "type": "Application Form",
+          "amount": 50,
+          "currency": "USD",
+          "period": "One Time",
+          "confidence": "",
+          "sourceIds": [],
+          "lastVerifiedAt": "",
+          "admissionCycle": ""
+        }
+      ],
+      "sources": [
+        {
+          "id": "uniguide-sl:source:1",
+          "institutionId": "uniguide-sl",
+          "type": "For testing only",
+          "url": "https://msdumbuya.vercel.app",
+          "checkedAt": "2026-11-07",
+          "confidence": ""
+        },
+        {
+          "id": "uniguide-sl:source:2",
+          "institutionId": "uniguide-sl",
+          "type": "",
+          "url": "",
+          "checkedAt": "",
+          "confidence": ""
+        }
+      ],
+      "verification": {
+        "status": "",
+        "checkedAt": "",
+        "sourceIds": []
+      }
+    }  
+First, inspect the reference JSON and match its existing structure, field names, value formats, and ID conventions. Each university is an object inside the top-level "institutions" array, with its own "campuses", "programs", "entryRules", "fees", and "sources" arrays nested inside it. Generate only the new university object—not the surrounding {"institutions": [...]} wrapper and not the existing universities.
+
+
+Research the official website thoroughly, including relevant pages for programmes, admissions, campuses, facilities, fees, and application steps. Use other sources only when needed, and identify them in the record. Do not invent, estimate, or infer facts. If information cannot be confirmed, use the reference file’s convention for unknown values (usually null, an empty array, or an unverified status).
+
+Requirements:
+- Use a unique lowercase kebab-case institution ID. Use consistent IDs for its nested records, following the reference JSON’s conventions.
+- Nest all records belonging to the university inside that university object; do not create separate top-level arrays.
+- Include all programmes you can verify. For each, include its name, level, department/faculty, duration when published, description, campus references, provenance, and entryRuleIds.
+- Keep campus locations separate from facilities. Do not list addresses or districts as facilities.
+- Add structured entry rules only when supported by a source. Distinguish general, level-specific, and program-specific requirements. Link program-specific rules using entryRuleIds and programIds, following the reference format.
+- Do not turn vague text such as “relevant credits” into specific subject or grade requirements. Preserve uncertainty and mark unsupported requirements unverified.
+- Include fees only when a source supports them. Preserve the stated currency, amount, and period; do not convert currencies or guess missing values.
+- Include admissions steps, required documents, and facilities only when found in sources.
+- Add source records with URLs, source type, checked date, and confidence. Add relevant sourceIds to the records they support.
+- Don’t include personal opinions, unsupported accreditation claims, bank account details, or unrelated promotional copy.
+- Follow the reference file exactly; do not add fields or change its schema.
+
+Before responding, check that the record is valid JSON, IDs are unique, nested records reference the correct institution, program entryRuleIds refer to rules in this record, and sourceIds refer to sources in this record.
+
+Return only the JSON object. No Markdown fences, comments, explanations, or extra text.
