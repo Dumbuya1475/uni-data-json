@@ -1,6 +1,6 @@
 Generate one complete university record for my existing universities.json file.
 
-OFFICIAL UNIVERSITY WEBSITE: replace_with_university_name
+OFFICIAL UNIVERSITY WEBSITE: i will upload the name next
 
 
 REFERENCE JSON: 
