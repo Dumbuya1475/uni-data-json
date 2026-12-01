@@ -1,0 +1,340 @@
+{
+  "id": "ambassador-wurie-institute-of-management-and-technology",
+  "name": "Ambassador Wurie Institute of Management and Technology",
+  "slug": "ambassador-wurie-institute-of-management-and-technology",
+  "type": "Private",
+  "category": "Technical and Vocational Education and Training (TVET)",
+  "description": "Ambassador Wurie Institute of Management and Technology (AWIMAT) is a private tertiary and technical education institution located at 150 Upper Philip Street, Wellington, Freetown, Sierra Leone. The institution provides training in management, technology, engineering and humanities, with certificate, diploma and technical vocational programmes.",
+  "about": "Ambassador Wurie Institute of Management and Technology was established to provide educational and practical skills training for students and young people in Sierra Leone. A newspaper report published in December 2022 documented the institution's first matriculation ceremony, at which 300 students were welcomed. The report listed programmes in project management, purchasing and supply management, tourism and hotel management, public health, building technology, electrical and electronics, performance management, rural sociology, peace and development, human resource management, entrepreneurship and computer studies. A published 2026 list of institutions granted TVET accreditation records the institution under the name Ambassador Wurrie Institute of Management and Technology, with accreditation year 2021 and programme areas in business management, engineering, technology and humanities.",
+  "location": "150 Upper Philip Street, Wellington, Freetown, Western Area, Sierra Leone",
+  "established": null,
+  "studentPopulation": null,
+  "campusIds": [
+    "ambassador-wurie-institute-of-management-and-technology:campus:1"
+  ],
+  "parentInstitutionId": null,
+  "parentInstitutionName": null,
+  "awardingBodyId": null,
+  "awardingBodyName": null,
+  "contact": {
+    "email": null,
+    "phone": "+232 78 462500",
+    "website": "https://awimatcollege.websites.co.in/"
+  },
+  "levels": [
+    "Certificate",
+    "National Vocational Certificate (NVC)",
+    "National Technical Certificate (NTC)",
+    "Diploma"
+  ],
+  "departments": [
+    "Business Management",
+    "Engineering",
+    "Technology",
+    "Humanities"
+  ],
+  "tags": [
+    "Management",
+    "Technology",
+    "Technical Education",
+    "Vocational Training",
+    "Business Management",
+    "Engineering",
+    "Public Health",
+    "Tourism and Hospitality",
+    "Human Resource Management",
+    "Computer Studies",
+    "Entrepreneurship",
+    "Project Management"
+  ],
+  "facilities": [
+    "Student accommodation"
+  ],
+  "applicationProcess": [],
+  "requiredDocuments": [],
+  "accreditationStatus": "A published 2026 list of institutions granted TVET accreditation by the National Council for Technical Vocational and Other Academic Awards records Ambassador Wurrie Institute of Management and Technology in Western Area Urban District. The list records programme areas in Business Management, Engineering, Technology and Humanities, with NVC, NTC and Diploma levels, and an accreditation year of 2021. A 2022 newspaper report also stated that the institution had accreditation to operate undergraduate courses. Current accreditation status and the specific programmes approved for delivery should be confirmed with the relevant regulatory authorities.",
+  "lastVerifiedAt": "2026-12-01",
+  "admissionCycle": null,
+  "warnings": [
+    "The institution's name appears with slightly different spellings in public records: Ambassador Wurie Institute of Management and Technology and Ambassador Wurrie Institute of Management and Technology.",
+    "The institution's website is listed in a third-party school directory; its current content and official status could not be independently confirmed.",
+    "The programme list is based on a newspaper report published in 2022 and should not be interpreted as confirmation that every programme is currently available.",
+    "The accreditation information comes from a 2026 list hosted on a third-party document platform. Current accreditation and individual programme approvals should be confirmed directly with the relevant regulatory authority.",
+    "The telephone number is taken from a third-party school directory and has not been independently confirmed through an official contact page.",
+    "The institution's establishment year, current student population, tuition fees, admission dates, entry requirements and application procedures could not be verified."
+  ],
+  "campuses": [
+    {
+      "id": "ambassador-wurie-institute-of-management-and-technology:campus:1",
+      "institutionId": "ambassador-wurie-institute-of-management-and-technology",
+      "name": "Wellington Campus",
+      "address": "150 Upper Philip Street, Wellington, Freetown, Sierra Leone",
+      "district": "Western Area Urban",
+      "region": "Western Area",
+      "sourceIds": [
+        "ambassador-wurie-institute-of-management-and-technology:source:1",
+        "ambassador-wurie-institute-of-management-and-technology:source:2"
+      ]
+    }
+  ],
+  "programs": [
+    {
+      "id": "ambassador-wurie-institute-of-management-and-technology:program:1",
+      "institutionId": "ambassador-wurie-institute-of-management-and-technology",
+      "campusIds": [
+        "ambassador-wurie-institute-of-management-and-technology:campus:1"
+      ],
+      "name": "Project Management",
+      "department": "Business Management",
+      "level": "Certificate and Diploma",
+      "levels": [
+        "Certificate",
+        "Diploma"
+      ],
+      "durationMonths": null,
+      "description": "Project Management was listed among the certificate and diploma courses reported by the institution in 2022.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "ambassador-wurie-institute-of-management-and-technology:program:2",
+      "institutionId": "ambassador-wurie-institute-of-management-and-technology",
+      "campusIds": [
+        "ambassador-wurie-institute-of-management-and-technology:campus:1"
+      ],
+      "name": "Purchasing and Supply Management",
+      "department": "Business Management",
+      "level": "Certificate and Diploma",
+      "levels": [
+        "Certificate",
+        "Diploma"
+      ],
+      "durationMonths": null,
+      "description": "Purchasing and Supply Management was listed among the institution's reported certificate and diploma courses.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "ambassador-wurie-institute-of-management-and-technology:program:3",
+      "institutionId": "ambassador-wurie-institute-of-management-and-technology",
+      "campusIds": [
+        "ambassador-wurie-institute-of-management-and-technology:campus:1"
+      ],
+      "name": "Tourism and Hotel Management",
+      "department": "Business Management",
+      "level": "Certificate and Diploma",
+      "levels": [
+        "Certificate",
+        "Diploma"
+      ],
+      "durationMonths": null,
+      "description": "Tourism and Hotel Management was listed among the institution's reported certificate and diploma courses.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "ambassador-wurie-institute-of-management-and-technology:program:4",
+      "institutionId": "ambassador-wurie-institute-of-management-and-technology",
+      "campusIds": [
+        "ambassador-wurie-institute-of-management-and-technology:campus:1"
+      ],
+      "name": "Public Health",
+      "department": "Humanities",
+      "level": "Certificate and Diploma",
+      "levels": [
+        "Certificate",
+        "Diploma"
+      ],
+      "durationMonths": null,
+      "description": "Public Health was listed among the institution's reported certificate and diploma courses. The current programme title and approval status should be confirmed.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "ambassador-wurie-institute-of-management-and-technology:program:5",
+      "institutionId": "ambassador-wurie-institute-of-management-and-technology",
+      "campusIds": [
+        "ambassador-wurie-institute-of-management-and-technology:campus:1"
+      ],
+      "name": "Building Technology",
+      "department": "Engineering",
+      "level": "Certificate and Diploma",
+      "levels": [
+        "Certificate",
+        "Diploma"
+      ],
+      "durationMonths": null,
+      "description": "Building Technology was listed among the institution's reported certificate and diploma courses.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "ambassador-wurie-institute-of-management-and-technology:program:6",
+      "institutionId": "ambassador-wurie-institute-of-management-and-technology",
+      "campusIds": [
+        "ambassador-wurie-institute-of-management-and-technology:campus:1"
+      ],
+      "name": "Electrical and Electronics",
+      "department": "Engineering",
+      "level": "Certificate and Diploma",
+      "levels": [
+        "Certificate",
+        "Diploma"
+      ],
+      "durationMonths": null,
+      "description": "Electrical and Electronics was listed among the institution's reported certificate and diploma courses.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "ambassador-wurie-institute-of-management-and-technology:program:7",
+      "institutionId": "ambassador-wurie-institute-of-management-and-technology",
+      "campusIds": [
+        "ambassador-wurie-institute-of-management-and-technology:campus:1"
+      ],
+      "name": "Performance Management",
+      "department": "Business Management",
+      "level": "Certificate and Diploma",
+      "levels": [
+        "Certificate",
+        "Diploma"
+      ],
+      "durationMonths": null,
+      "description": "Performance Management was listed among the institution's reported certificate and diploma courses.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "ambassador-wurie-institute-of-management-and-technology:program:8",
+      "institutionId": "ambassador-wurie-institute-of-management-and-technology",
+      "campusIds": [
+        "ambassador-wurie-institute-of-management-and-technology:campus:1"
+      ],
+      "name": "Rural Sociology",
+      "department": "Humanities",
+      "level": "Certificate and Diploma",
+      "levels": [
+        "Certificate",
+        "Diploma"
+      ],
+      "durationMonths": null,
+      "description": "Rural Sociology was listed among the institution's reported certificate and diploma courses.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "ambassador-wurie-institute-of-management-and-technology:program:9",
+      "institutionId": "ambassador-wurie-institute-of-management-and-technology",
+      "campusIds": [
+        "ambassador-wurie-institute-of-management-and-technology:campus:1"
+      ],
+      "name": "Peace and Development",
+      "department": "Humanities",
+      "level": "Certificate and Diploma",
+      "levels": [
+        "Certificate",
+        "Diploma"
+      ],
+      "durationMonths": null,
+      "description": "Peace and Development was listed among the institution's reported certificate and diploma courses.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "ambassador-wurie-institute-of-management-and-technology:program:10",
+      "institutionId": "ambassador-wurie-institute-of-management-and-technology",
+      "campusIds": [
+        "ambassador-wurie-institute-of-management-and-technology:campus:1"
+      ],
+      "name": "Human Resource Management",
+      "department": "Business Management",
+      "level": "Certificate and Diploma",
+      "levels": [
+        "Certificate",
+        "Diploma"
+      ],
+      "durationMonths": null,
+      "description": "Human Resource Management was listed among the institution's reported certificate and diploma courses.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "ambassador-wurie-institute-of-management-and-technology:program:11",
+      "institutionId": "ambassador-wurie-institute-of-management-and-technology",
+      "campusIds": [
+        "ambassador-wurie-institute-of-management-and-technology:campus:1"
+      ],
+      "name": "Entrepreneurship",
+      "department": "Business Management",
+      "level": "Certificate and Diploma",
+      "levels": [
+        "Certificate",
+        "Diploma"
+      ],
+      "durationMonths": null,
+      "description": "Entrepreneurship was listed among the institution's reported certificate and diploma courses.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "ambassador-wurie-institute-of-management-and-technology:program:12",
+      "institutionId": "ambassador-wurie-institute-of-management-and-technology",
+      "campusIds": [
+        "ambassador-wurie-institute-of-management-and-technology:campus:1"
+      ],
+      "name": "Computer Studies",
+      "department": "Technology",
+      "level": "Certificate and Diploma",
+      "levels": [
+        "Certificate",
+        "Diploma"
+      ],
+      "durationMonths": null,
+      "description": "Computer Studies was listed among the institution's reported certificate and diploma courses.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "ambassador-wurie-institute-of-management-and-technology:program:13",
+      "institutionId": "ambassador-wurie-institute-of-management-and-technology",
+      "campusIds": [
+        "ambassador-wurie-institute-of-management-and-technology:campus:1"
+      ],
+      "name": "Mass Communications",
+      "department": "Humanities",
+      "level": "Certificate and Diploma",
+      "levels": [
+        "Certificate",
+        "Diploma"
+      ],
+      "durationMonths": null,
+      "description": "Mass Communications was listed among the institution's reported certificate and diploma courses.",
+      "entryRuleIds": []
+    }
+  ],
+  "entryRules": [],
+  "fees": [],
+  "sources": [
+    {
+      "id": "ambassador-wurie-institute-of-management-and-technology:source:1",
+      "institutionId": "ambassador-wurie-institute-of-management-and-technology",
+      "type": "Institutional listing and contact information",
+      "url": "https://www.schoolandcollegelistings.com/SL/Freetown/179065901963239/Ambassador-Wurie-Institute-of-Management-and-Technology",
+      "checkedAt": "2026-12-01",
+      "confidence": "Medium"
+    },
+    {
+      "id": "ambassador-wurie-institute-of-management-and-technology:source:2",
+      "institutionId": "ambassador-wurie-institute-of-management-and-technology",
+      "type": "News report on matriculation and programmes",
+      "url": "https://thecalabashnewspaper.com/archives/30632",
+      "checkedAt": "2026-12-01",
+      "confidence": "Medium"
+    },
+    {
+      "id": "ambassador-wurie-institute-of-management-and-technology:source:3",
+      "institutionId": "ambassador-wurie-institute-of-management-and-technology",
+      "type": "TVET accreditation listing",
+      "url": "https://www.scribd.com/document/1075602457/Updated-List-of-Accredited-Institutions-2026",
+      "checkedAt": "2026-12-01",
+      "confidence": "Medium"
+    }
+  ],
+  "verification": {
+    "status": "partially_verified",
+    "checkedAt": "2026-12-01",
+    "sourceIds": [
+      "ambassador-wurie-institute-of-management-and-technology:source:1",
+      "ambassador-wurie-institute-of-management-and-technology:source:2",
+      "ambassador-wurie-institute-of-management-and-technology:source:3"
+    ]
+  }
+}

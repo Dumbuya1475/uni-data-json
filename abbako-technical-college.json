@@ -1,0 +1,124 @@
+{
+  "id": "abbako-technical-college",
+  "name": "ABBAKO Technical College",
+  "slug": "abbako-technical-college",
+  "type": "Private",
+  "category": null,
+  "description": "ABBAKO Technical College is a technical and vocational education institution located in Port Loko, Sierra Leone. The institution provides technical, vocational and teacher education opportunities in areas including technology, science, business management and humanities.",
+  "about": "ABBAKO Technical College, also referred to as ABBAKO Technical Institute, is a tertiary and vocational education institution in Port Loko District, Sierra Leone. The institution appears in historical and published listings of technical and vocational education institutions in Sierra Leone. Available institutional listings identify it as offering technical and vocational education and training across technology, science, business management, humanities and teacher education.",
+  "location": "Port Loko City",
+  "established": null,
+  "studentPopulation": null,
+  "campusIds": [
+    "abbako-technical-college:campus:1"
+  ],
+  "parentInstitutionId": null,
+  "parentInstitutionName": null,
+  "awardingBodyId": null,
+  "awardingBodyName": null,
+  "contact": {
+    "email": null,
+    "phone": "+232 76 648821",
+    "website": null
+  },
+  "levels": [
+    "national technical certificate",
+    "diploma",
+    "higher diploma",
+    "teacher education"
+  ],
+  "departments": [],
+  "tags": [
+    "Technical Education",
+    "Vocational Education",
+    "Technology",
+    "Science",
+    "Business Management",
+    "Humanities",
+    "Teacher Education"
+  ],
+  "facilities": [],
+  "applicationProcess": [],
+  "requiredDocuments": [],
+  "accreditationStatus": "Listed in published Sierra Leone technical and vocational education institution records. Specific current programme accreditation details require confirmation from the relevant regulatory authority.",
+  "lastVerifiedAt": "2026-12-01",
+  "admissionCycle": null,
+  "warnings": [
+    "No independently verified official institutional website was identified during research.",
+    "The institution is also listed under the name ABBAKO Technical Institute.",
+    "The address and telephone number are based on third-party institutional directory information.",
+    "Specific programme names, departments, entry requirements, fees and application procedures could not be independently verified.",
+    "Published accreditation information identifies technical and vocational education categories and qualification levels but does not establish the current accreditation status of every programme.",
+    "The institution's current admissions cycle has not been confirmed."
+  ],
+  "campuses": [
+    {
+      "id": "abbako-technical-college:campus:1",
+      "institutionId": "abbako-technical-college",
+      "name": "Port Loko Main Campus",
+      "address": "Falaba Road, by Ministry of Agriculture, Port Loko City, Sierra Leone",
+      "district": "Port Loko",
+      "region": "Northern",
+      "sourceIds": [
+        "abbako-technical-college:source:1",
+        "abbako-technical-college:source:2"
+      ]
+    }
+  ],
+  "programs": [],
+  "entryRules": [],
+  "fees": [],
+  "sources": [
+    {
+      "id": "abbako-technical-college:source:1",
+      "institutionId": "abbako-technical-college",
+      "type": "Third-party institutional directory - ABBAKO Technical Institute contact information",
+      "url": "https://www.goafricaonline.com/sl/31263-abbako-technical-institute-formation-professionnelle-port-loko-sierra-leone",
+      "checkedAt": "2026-12-01",
+      "confidence": "Medium"
+    },
+    {
+      "id": "abbako-technical-college:source:2",
+      "institutionId": "abbako-technical-college",
+      "type": "Institutional social media listing - ABBAKO Technical College Port Loko address and institutional activities",
+      "url": "https://www.schoolandcollegelistings.com/SL/Port-Loko/437156199491989/Abbako-technical-college-port-loko",
+      "checkedAt": "2026-12-01",
+      "confidence": "Medium"
+    },
+    {
+      "id": "abbako-technical-college:source:3",
+      "institutionId": "abbako-technical-college",
+      "type": "Sierra Leone Ministry of Basic and Senior Secondary Education - Diagnostic Study of the TVET Sector",
+      "url": "https://mbsse.gov.sl/wp-content/uploads/2020/03/Diagnostic-Study-of-the-TVET-Sector-in-Sierra-Leoene.pdf",
+      "checkedAt": "2026-12-01",
+      "confidence": "Medium"
+    },
+    {
+      "id": "abbako-technical-college:source:4",
+      "institutionId": "abbako-technical-college",
+      "type": "Published 2026 list of accredited technical and vocational education institutions - National Council for Technical Vocational and Other Academic Awards",
+      "url": "https://www.scribd.com/document/1075602457/Updated-List-of-Accredited-Institutions-2026",
+      "checkedAt": "2026-12-01",
+      "confidence": "Medium"
+    },
+    {
+      "id": "abbako-technical-college:source:5",
+      "institutionId": "abbako-technical-college",
+      "type": "BRAC Sierra Leone Labour Market Assessment Report - reference to ABBAKO Private TVET",
+      "url": "https://bracusa.org/wp-content/uploads/2022/02/Final-Sierra-Leone-LMA-Report-1.pdf",
+      "checkedAt": "2026-12-01",
+      "confidence": "Medium"
+    }
+  ],
+  "verification": {
+    "status": "partially_verified",
+    "checkedAt": "2026-12-01",
+    "sourceIds": [
+      "abbako-technical-college:source:1",
+      "abbako-technical-college:source:2",
+      "abbako-technical-college:source:3",
+      "abbako-technical-college:source:4",
+      "abbako-technical-college:source:5"
+    ]
+  }
+}

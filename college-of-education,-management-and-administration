@@ -1,0 +1,110 @@
+{
+  "id": "college-of-education-management-and-administration",
+  "name": "College of Education, Management and Administration",
+  "slug": "college-of-education-management-and-administration",
+  "type": "Private",
+  "category": "TVET and Teacher Education",
+  "description": "College of Education, Management and Administration is a tertiary and technical vocational education institution listed in Bo District, Sierra Leone. Its published accreditation record identifies programme areas in Science, Technology, Humanities, Business Management and Teacher Education.",
+  "about": "The College of Education, Management and Administration is identified in the published 2026 list of accredited institutions in Sierra Leone. The listing records the college in New York Section, Bo, with accreditation year 2023. It identifies National Technical Certificate, Diploma, Higher Diploma and teacher education qualification pathways. Individual course titles and current admissions information have not been independently verified.",
+  "location": "New York Section, Bo City, Bo District, Sierra Leone",
+  "established": null,
+  "studentPopulation": null,
+  "campusIds": [
+    "college-of-education-management-and-administration:campus:1"
+  ],
+  "parentInstitutionId": null,
+  "parentInstitutionName": null,
+  "awardingBodyId": null,
+  "awardingBodyName": null,
+  "contact": {
+    "email": null,
+    "phone": null,
+    "website": null
+  },
+  "levels": [
+    "National Technical Certificate (NTC)",
+    "Diploma",
+    "Higher Diploma",
+    "Teacher Certificate (TC)",
+    "Higher Teacher Certificate (HTC)",
+    "Higher Teacher Professional (HTP)",
+    "Higher Teacher Status (HTS)"
+  ],
+  "departments": [
+    "Science",
+    "Technology",
+    "Humanities",
+    "Business Management",
+    "Teacher Education"
+  ],
+  "tags": [
+    "College",
+    "TVET",
+    "Teacher Education",
+    "Science",
+    "Technology",
+    "Humanities",
+    "Business Management",
+    "National Technical Certificate",
+    "Diploma",
+    "Higher Diploma",
+    "Bo District",
+    "Sierra Leone"
+  ],
+  "facilities": [],
+  "applicationProcess": [],
+  "requiredDocuments": [],
+  "accreditationStatus": "The 2026 published accreditation list identifies the College of Education, Management and Administration in Bo District, with accreditation year 2023. It records programme areas in Science, Technology, Humanities, Business Management and Teacher Education, with NTC, Diploma, Higher Diploma and teacher education qualification levels. The listing is a third-party-hosted copy; current institutional and programme approval should be confirmed with the National Council for Technical, Vocational and Other Academic Awards and the relevant teacher education authority.",
+  "lastVerifiedAt": "2026-12-01",
+  "admissionCycle": null,
+  "warnings": [
+    "The institution's name, location, broad programme areas and qualification levels are based on a third-party-hosted copy of the 2026 accreditation list.",
+    "No official institutional website, verified telephone number or email address was located.",
+    "The accreditation listing provides broad programme categories rather than individual course titles. The programs array is therefore empty to avoid inventing courses.",
+    "The listed qualification abbreviations HTC, HTP and HTS should be confirmed with the relevant regulatory authority before being interpreted as specific awards.",
+    "No verified establishment year, student population, tuition fees, admission requirements, programme durations or current intake dates were found.",
+    "The institution should not be confused with similarly named Colleges of Management and Administration elsewhere in Sierra Leone."
+  ],
+  "campuses": [
+    {
+      "id": "college-of-education-management-and-administration:campus:1",
+      "institutionId": "college-of-education-management-and-administration",
+      "name": "Bo Campus",
+      "address": "New York Section, Bo City, Bo District, Sierra Leone",
+      "district": "Bo",
+      "region": "Southern Province",
+      "sourceIds": [
+        "college-of-education-management-and-administration:source:1"
+      ]
+    }
+  ],
+  "programs": [],
+  "entryRules": [],
+  "fees": [],
+  "sources": [
+    {
+      "id": "college-of-education-management-and-administration:source:1",
+      "institutionId": "college-of-education-management-and-administration",
+      "type": "Published 2026 list of institutions granted accreditation for TVET and teacher education programmes",
+      "url": "https://www.scribd.com/document/1075602457/Updated-List-of-Accredited-Institutions-2026",
+      "checkedAt": "2026-12-01",
+      "confidence": "Medium"
+    },
+    {
+      "id": "college-of-education-management-and-administration:source:2",
+      "institutionId": "college-of-education-management-and-administration",
+      "type": "National Council for Technical, Vocational and Other Academic Awards",
+      "url": "https://nctva.gov.sl/",
+      "checkedAt": "2026-12-01",
+      "confidence": "Low"
+    }
+  ],
+  "verification": {
+    "status": "partially_verified",
+    "checkedAt": "2026-12-01",
+    "sourceIds": [
+      "college-of-education-management-and-administration:source:1",
+      "college-of-education-management-and-administration:source:2"
+    ]
+  }
+}

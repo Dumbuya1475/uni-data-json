@@ -1,0 +1,171 @@
+{
+  "id": "bu-ali-sina-nursing-school",
+  "name": "Bu Ali Sina School of Nursing",
+  "slug": "bu-ali-sina-nursing-school",
+  "type": "Private",
+  "category": "Nursing and Allied Health Training Institution",
+  "description": "Bu Ali Sina School of Nursing is a nursing training institution located in Freetown, Sierra Leone. It provides professional nursing education and is listed among accredited nursing and midwifery training institutions by the Sierra Leone Nursing and Midwifery Council.",
+  "about": "Bu Ali Sina is identified in public education and health-sector records as a nursing training institution in Freetown. It is included in the Sierra Leone Nursing and Midwifery Council's directory of accredited training institutions and was also included in a 2023–2024 study of accredited health-worker training providers in Sierra Leone.",
+  "location": "Freetown, Western Area Urban District, Sierra Leone",
+  "established": null,
+  "studentPopulation": null,
+  "campusIds": [
+    "bu-ali-sina-nursing-school:campus:1"
+  ],
+  "parentInstitutionId": null,
+  "parentInstitutionName": null,
+  "awardingBodyId": null,
+  "awardingBodyName": null,
+  "contact": {
+    "email": null,
+    "phone": "+232 79 818760",
+    "website": null
+  },
+  "levels": [
+    "Nursing Training",
+    "Diploma in Nursing",
+    "State Registered Nursing (SRN)"
+  ],
+  "departments": [
+    "Nursing"
+  ],
+  "tags": [
+    "Nursing",
+    "Healthcare Education",
+    "Nursing Training",
+    "Diploma",
+    "State Registered Nursing",
+    "Freetown",
+    "Accredited Training Institution"
+  ],
+  "facilities": [],
+  "applicationProcess": [
+    {
+      "step": 1,
+      "title": "Contact the School",
+      "description": "Contact Bu Ali Sina School of Nursing directly to request current admission information and application instructions."
+    },
+    {
+      "step": 2,
+      "title": "Request Admission Requirements",
+      "description": "Ask the school to confirm the nursing programme currently accepting applicants, its entry requirements and application deadlines."
+    },
+    {
+      "step": 3,
+      "title": "Submit an Application",
+      "description": "Obtain and complete the school's application form and submit it according to the instructions provided by the institution."
+    },
+    {
+      "step": 4,
+      "title": "Confirm Registration",
+      "description": "Confirm the programme's approval, fees, duration and registration arrangements with the school and the relevant nursing regulatory authority."
+    }
+  ],
+  "requiredDocuments": [],
+  "accreditationStatus": "Bu Ali Sina School of Nursing is listed in the Sierra Leone Nursing and Midwifery Council's online directory of accredited training institutions. It is also identified as an accredited provider in a published 2023–2024 study of health-worker training institutions in Sierra Leone. Applicants should confirm the current approval of their specific nursing programme directly with the Council.",
+  "lastVerifiedAt": "2026-12-01",
+  "admissionCycle": null,
+  "warnings": [
+    "The name appears in public records as both Bu Ali Sina School of Nursing and Bu Alisina Nursing School. The record uses the school-of-nursing identity rather than the unrelated Bu Ali Sina University in Iran.",
+    "A current institutional website and official email address were not located.",
+    "The telephone number is from a business directory and should be confirmed before use.",
+    "The Sierra Leone Nursing and Midwifery Council listing supports the institution's inclusion among accredited training institutions, but does not provide a complete programme catalogue or detailed admission requirements in the retrieved information.",
+    "A Diploma in Nursing and State Registered Nursing are referenced in public material, but current programme availability, qualification titles, duration and entry requirements need confirmation.",
+    "No verified tuition fees, student population, establishment year or current admission cycle were found."
+  ],
+  "campuses": [
+    {
+      "id": "bu-ali-sina-nursing-school:campus:1",
+      "institutionId": "bu-ali-sina-nursing-school",
+      "name": "Freetown Campus",
+      "address": "58 Wilkinson Road, Freetown, Sierra Leone",
+      "district": "Western Area Urban",
+      "region": "Western Area",
+      "sourceIds": [
+        "bu-ali-sina-nursing-school:source:1",
+        "bu-ali-sina-nursing-school:source:2",
+        "bu-ali-sina-nursing-school:source:3"
+      ]
+    }
+  ],
+  "programs": [
+    {
+      "id": "bu-ali-sina-nursing-school:program:1",
+      "institutionId": "bu-ali-sina-nursing-school",
+      "campusIds": [
+        "bu-ali-sina-nursing-school:campus:1"
+      ],
+      "name": "Diploma in Nursing",
+      "department": "Nursing",
+      "level": "Diploma",
+      "levels": [
+        "Diploma"
+      ],
+      "durationMonths": null,
+      "description": "A nursing diploma is referenced in publicly available examination material associated with Bu Ali Sina Nursing School. The current official programme title and availability should be confirmed with the institution.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "bu-ali-sina-nursing-school:program:2",
+      "institutionId": "bu-ali-sina-nursing-school",
+      "campusIds": [
+        "bu-ali-sina-nursing-school:campus:1"
+      ],
+      "name": "State Registered Nursing (SRN)",
+      "department": "Nursing",
+      "level": "Professional Nursing Training",
+      "levels": [
+        "Professional Nursing Training"
+      ],
+      "durationMonths": null,
+      "description": "State Registered Nursing is associated with Bu Ali Sina in public references to nursing training in Freetown. Current programme approval and intake should be confirmed with the Sierra Leone Nursing and Midwifery Council.",
+      "entryRuleIds": []
+    }
+  ],
+  "entryRules": [],
+  "fees": [],
+  "sources": [
+    {
+      "id": "bu-ali-sina-nursing-school:source:1",
+      "institutionId": "bu-ali-sina-nursing-school",
+      "type": "Sierra Leone Nursing and Midwifery Council - Accredited Training Institutions",
+      "url": "https://slnmc.dsti.gov.sl/",
+      "checkedAt": "2026-12-01",
+      "confidence": "High"
+    },
+    {
+      "id": "bu-ali-sina-nursing-school:source:2",
+      "institutionId": "bu-ali-sina-nursing-school",
+      "type": "Peer-reviewed study of accredited health-worker training providers in Sierra Leone",
+      "url": "https://gh.bmj.com/content/bmjgh/10/11/e021043.full.pdf",
+      "checkedAt": "2026-12-01",
+      "confidence": "High"
+    },
+    {
+      "id": "bu-ali-sina-nursing-school:source:3",
+      "institutionId": "bu-ali-sina-nursing-school",
+      "type": "Local business directory listing",
+      "url": "https://www.google.com/maps/search/?api=1&query=Bu+Alisina+Nursing+School+Freetown",
+      "checkedAt": "2026-12-01",
+      "confidence": "Medium"
+    },
+    {
+      "id": "bu-ali-sina-nursing-school:source:4",
+      "institutionId": "bu-ali-sina-nursing-school",
+      "type": "Public examination material referencing the school and Diploma in Nursing",
+      "url": "https://askfilo.com/user-question-answers-smart-solutions/bu-ali-sina-nursing-school-58-wilkinson-road-freetown-set-2-3431373834393338",
+      "checkedAt": "2026-12-01",
+      "confidence": "Low"
+    }
+  ],
+  "verification": {
+    "status": "partially_verified",
+    "checkedAt": "2026-12-01",
+    "sourceIds": [
+      "bu-ali-sina-nursing-school:source:1",
+      "bu-ali-sina-nursing-school:source:2",
+      "bu-ali-sina-nursing-school:source:3",
+      "bu-ali-sina-nursing-school:source:4"
+    ]
+  }
+}

@@ -1,0 +1,354 @@
+{
+  "id": "harvest-christian-college",
+  "name": "Harvest Christian College",
+  "slug": "harvest-christian-college",
+  "type": "Private",
+  "category": "Theological and Christian Higher Education",
+  "description": "Harvest Christian College (HCC) is a Christian theological training institution located on Pademba Road in Freetown, Sierra Leone. It provides theological, ministry, Christian counselling and management education for individuals preparing for Christian ministry and related vocations.",
+  "about": "Harvest Christian College, formerly known as Bethel Christian College, is the Sierra Leone campus of Harvest Intercontinental Ministries-Unlimited Theology (HIM-U Theology). The institution describes itself as a Charismatic Pentecostal college established to provide academic, spiritual and practical preparation for Christian ministry. Its published academic programmes include Personal Spiritual Development, Diploma in Theology, Associate Degree, Bachelor in Theology, Bachelor in Ministry and Bachelor in Christian Counselling. The college also announced a management programme with certificate and diploma options in 2025.",
+  "location": "111 Pademba Road, opposite Freetown Central Prison, Freetown, Western Area Urban District, Sierra Leone",
+  "established": null,
+  "studentPopulation": null,
+  "campusIds": [
+    "harvest-christian-college:campus:1"
+  ],
+  "parentInstitutionId": null,
+  "parentInstitutionName": "Harvest Intercontinental Ministries-Unlimited Theology (HIM-U Theology)",
+  "awardingBodyId": null,
+  "awardingBodyName": null,
+  "contact": {
+    "email": null,
+    "phone": "+232 76 602904",
+    "website": "https://himutheology.org/sierraleone/"
+  },
+  "levels": [
+    "Certificate",
+    "Diploma",
+    "Associate Degree",
+    "Bachelor's Degree"
+  ],
+  "departments": [
+    "Theology",
+    "Christian Ministry",
+    "Christian Counselling",
+    "Management",
+    "Personal Spiritual Development"
+  ],
+  "tags": [
+    "Private College",
+    "Christian College",
+    "Theological Education",
+    "Pentecostal",
+    "Theology",
+    "Christian Ministry",
+    "Christian Counselling",
+    "Management",
+    "Certificate",
+    "Diploma",
+    "Associate Degree",
+    "Bachelor's Degree",
+    "Freetown"
+  ],
+  "facilities": [],
+  "applicationProcess": [
+    {
+      "step": 1,
+      "title": "Contact the College",
+      "description": "Contact Harvest Christian College through its published telephone number or official website to obtain current admission information."
+    },
+    {
+      "step": 2,
+      "title": "Obtain an Application Form",
+      "description": "The college's admissions information states that applicants should obtain an official application form from the College Registry. The form is described as non-refundable."
+    },
+    {
+      "step": 3,
+      "title": "Prepare the Required Documents",
+      "description": "Prepare a personal Christian testimony, an educational transcript and three recommendation letters as specified by the college."
+    },
+    {
+      "step": 4,
+      "title": "Submit the Application",
+      "description": "Submit the completed application form and supporting documents to the Registrar's Office for consideration by the admission committee."
+    },
+    {
+      "step": 5,
+      "title": "Attend the Admission Assessment",
+      "description": "Applicants may be required to take an entrance examination and/or attend an interview."
+    },
+    {
+      "step": 6,
+      "title": "Confirm Registration",
+      "description": "Confirm admission, programme availability, tuition fees, academic calendar and registration arrangements directly with the college."
+    }
+  ],
+  "requiredDocuments": [
+    "Completed official application form",
+    "Typed personal Christian testimony",
+    "Educational transcript indicating the applicant's level of education",
+    "Recommendation letter from a family member or spouse",
+    "Recommendation letter from an employer, if applicable, or a community leader",
+    "Recommendation letter from the applicant's local church pastor"
+  ],
+  "accreditationStatus": "The college's official website identifies it as a campus of Harvest Intercontinental Ministries-Unlimited Theology. Its website publishes theological and ministry qualifications, but the retrieved sources do not independently establish current Sierra Leone regulatory accreditation or recognition of each qualification. Applicants should confirm the approval and recognition of their intended programme with the relevant education authority before enrolling.",
+  "lastVerifiedAt": "2026-12-01",
+  "admissionCycle": "The college's website describes an academic year with first semester October to January and second semester March to June. A March 2025 announcement advertised a management programme beginning on 15 April 2025 and stated that the academic year would start in September 2025. These dates are historical and should not be treated as confirmation of the next intake.",
+  "warnings": [
+    "The institution was formerly known as Bethel Christian College. This former name is included to help distinguish it from other institutions with similar names.",
+    "The college's official website describes its Bachelor-level programmes, but independent confirmation of Sierra Leone accreditation and qualification recognition was not found.",
+    "The 2025 management programme announcement is historical. Current management programme availability should be confirmed with the college.",
+    "The official college website gives the address as 111 Pademba Road. A separate business listing gives 122 Pademba Road, so applicants should confirm the correct location before visiting.",
+    "The official website publishes a telephone number and WhatsApp contact, but no independently verified email address was retrieved.",
+    "The admission requirements listed here are taken from the college's published admissions page and may be updated by the institution.",
+    "No verified student population, establishment year, tuition schedule or current admission cycle was found."
+  ],
+  "campuses": [
+    {
+      "id": "harvest-christian-college:campus:1",
+      "institutionId": "harvest-christian-college",
+      "name": "Freetown Campus",
+      "address": "111 Pademba Road, opposite Freetown Central Prison, Freetown, Sierra Leone",
+      "district": "Western Area Urban",
+      "region": "Western Area",
+      "sourceIds": [
+        "harvest-christian-college:source:1",
+        "harvest-christian-college:source:2"
+      ]
+    }
+  ],
+  "programs": [
+    {
+      "id": "harvest-christian-college:program:1",
+      "institutionId": "harvest-christian-college",
+      "campusIds": [
+        "harvest-christian-college:campus:1"
+      ],
+      "name": "Personal Spiritual Development",
+      "department": "Personal Spiritual Development",
+      "level": "Non-degree theological study",
+      "levels": [
+        "Non-degree theological study"
+      ],
+      "durationMonths": 24,
+      "description": "A programme for students who wish to study selected modules each semester without pursuing a Diploma or Bachelor's qualification. The college describes the programme as taking place over a two-year period.",
+      "entryRuleIds": []
+    },
+    {
+      "id": "harvest-christian-college:program:2",
+      "institutionId": "harvest-christian-college",
+      "campusIds": [
+        "harvest-christian-college:campus:1"
+      ],
+      "name": "Diploma in Theology",
+      "department": "Theology",
+      "level": "Diploma",
+      "levels": [
+        "Diploma"
+      ],
+      "durationMonths": 24,
+      "description": "A two-academic-year theological training programme. The college's admissions page states that applicants should have attained basic education.",
+      "entryRuleIds": [
+        "harvest-christian-college:entry-rule:1"
+      ]
+    },
+    {
+      "id": "harvest-christian-college:program:3",
+      "institutionId": "harvest-christian-college",
+      "campusIds": [
+        "harvest-christian-college:campus:1"
+      ],
+      "name": "Associate Degree",
+      "department": "Theology",
+      "level": "Associate Degree",
+      "levels": [
+        "Associate Degree"
+      ],
+      "durationMonths": 36,
+      "description": "An associate degree pathway described by the college for applicants who have already obtained a secular degree. The published admissions page gives a three-academic-year duration.",
+      "entryRuleIds": [
+        "harvest-christian-college:entry-rule:2"
+      ]
+    },
+    {
+      "id": "harvest-christian-college:program:4",
+      "institutionId": "harvest-christian-college",
+      "campusIds": [
+        "harvest-christian-college:campus:1"
+      ],
+      "name": "Bachelor in Theology",
+      "department": "Theology",
+      "level": "Bachelor's Degree",
+      "levels": [
+        "Bachelor's Degree"
+      ],
+      "durationMonths": 48,
+      "description": "An undergraduate theological programme preparing students for Christian ministry and the interpretation and application of Scripture. The college's admissions page lists five GCE O-Level/WASSCE credits or a Diploma in Theology or a related biblical course as an entry route.",
+      "entryRuleIds": [
+        "harvest-christian-college:entry-rule:3"
+      ]
+    },
+    {
+      "id": "harvest-christian-college:program:5",
+      "institutionId": "harvest-christian-college",
+      "campusIds": [
+        "harvest-christian-college:campus:1"
+      ],
+      "name": "Bachelor in Ministry",
+      "department": "Christian Ministry",
+      "level": "Bachelor's Degree",
+      "levels": [
+        "Bachelor's Degree"
+      ],
+      "durationMonths": 48,
+      "description": "An undergraduate programme in Christian ministry designed to prepare students for ministry opportunities within churches and related vocations. The college lists the same general entry route as its Bachelor in Theology programme.",
+      "entryRuleIds": [
+        "harvest-christian-college:entry-rule:3"
+      ]
+    },
+    {
+      "id": "harvest-christian-college:program:6",
+      "institutionId": "harvest-christian-college",
+      "campusIds": [
+        "harvest-christian-college:campus:1"
+      ],
+      "name": "Bachelor in Christian Counselling",
+      "department": "Christian Counselling",
+      "level": "Bachelor's Degree",
+      "levels": [
+        "Bachelor's Degree"
+      ],
+      "durationMonths": 48,
+      "description": "An undergraduate programme in Christian counselling listed by the college as part of its theological and ministry education offerings.",
+      "entryRuleIds": [
+        "harvest-christian-college:entry-rule:3"
+      ]
+    },
+    {
+      "id": "harvest-christian-college:program:7",
+      "institutionId": "harvest-christian-college",
+      "campusIds": [
+        "harvest-christian-college:campus:1"
+      ],
+      "name": "Management Programme",
+      "department": "Management",
+      "level": "Certificate and Diploma",
+      "levels": [
+        "Certificate",
+        "Diploma"
+      ],
+      "durationMonths": null,
+      "description": "A management programme advertised by Harvest Intercontinental Ministries in March 2025. The announcement stated that certificate and diploma application forms would be available and that the programme was scheduled to begin on 15 April 2025. Current availability is unconfirmed.",
+      "entryRuleIds": []
+    }
+  ],
+  "entryRules": [
+    {
+      "id": "harvest-christian-college:entry-rule:1",
+      "programIds": [
+        "harvest-christian-college:program:2"
+      ],
+      "scope": "Programme-specific",
+      "level": "Diploma",
+      "description": "The college's admissions page states that applicants for the Diploma in Theology must have attained basic education. Applicants are also subject to the college's general admission requirements, which include an application form, Christian testimony, educational transcript, three recommendation letters and an entrance examination and/or interview.",
+      "minCredits": null,
+      "maxSittings": null,
+      "requiredSubjects": [],
+      "requiredElectiveGroups": [],
+      "alternativeRoutes": [],
+      "institutionId": "harvest-christian-college",
+      "confidence": "High",
+      "sourceIds": [
+        "harvest-christian-college:source:2"
+      ]
+    },
+    {
+      "id": "harvest-christian-college:entry-rule:2",
+      "programIds": [
+        "harvest-christian-college:program:3"
+      ],
+      "scope": "Programme-specific",
+      "level": "Associate Degree",
+      "description": "The college's admissions page describes this pathway for applicants who have already obtained a secular degree. General college admission requirements also apply.",
+      "minCredits": null,
+      "maxSittings": null,
+      "requiredSubjects": [],
+      "requiredElectiveGroups": [],
+      "alternativeRoutes": [
+        "Applicants with an existing secular degree may apply for the Associate Degree pathway."
+      ],
+      "institutionId": "harvest-christian-college",
+      "confidence": "High",
+      "sourceIds": [
+        "harvest-christian-college:source:2"
+      ]
+    },
+    {
+      "id": "harvest-christian-college:entry-rule:3",
+      "programIds": [
+        "harvest-christian-college:program:4",
+        "harvest-christian-college:program:5",
+        "harvest-christian-college:program:6"
+      ],
+      "scope": "Programme-specific",
+      "level": "Bachelor's Degree",
+      "description": "The college's admissions page states that applicants should have five credits in GCE O-Level/WASSCE or hold a Diploma in Theology or a related biblical course. The general application requirements and possible entrance examination and/or interview also apply.",
+      "minCredits": 5,
+      "maxSittings": null,
+      "requiredSubjects": [],
+      "requiredElectiveGroups": [],
+      "alternativeRoutes": [
+        "A Diploma in Theology or a related biblical course."
+      ],
+      "institutionId": "harvest-christian-college",
+      "confidence": "High",
+      "sourceIds": [
+        "harvest-christian-college:source:2"
+      ]
+    }
+  ],
+  "fees": [],
+  "sources": [
+    {
+      "id": "harvest-christian-college:source:1",
+      "institutionId": "harvest-christian-college",
+      "type": "Official institutional website - About and contact information",
+      "url": "https://himutheology.org/sierraleone/",
+      "checkedAt": "2026-12-01",
+      "confidence": "High"
+    },
+    {
+      "id": "harvest-christian-college:source:2",
+      "institutionId": "harvest-christian-college",
+      "type": "Official institutional website - Admissions, programmes and entry requirements",
+      "url": "https://himutheology.org/sierraleone/admissions.php",
+      "checkedAt": "2026-12-01",
+      "confidence": "High"
+    },
+    {
+      "id": "harvest-christian-college:source:3",
+      "institutionId": "harvest-christian-college",
+      "type": "Harvest Intercontinental Ministries - 2025 management programme announcement",
+      "url": "https://himu-global.org/news.php?sn=12",
+      "checkedAt": "2026-12-01",
+      "confidence": "High"
+    },
+    {
+      "id": "harvest-christian-college:source:4",
+      "institutionId": "harvest-christian-college",
+      "type": "Business directory listing",
+      "url": "https://www.google.com/maps/search/?api=1&query=Harvest+Christian+College+Freetown+Sierra+Leone",
+      "checkedAt": "2026-12-01",
+      "confidence": "Low"
+    }
+  ],
+  "verification": {
+    "status": "partially_verified",
+    "checkedAt": "2026-12-01",
+    "sourceIds": [
+      "harvest-christian-college:source:1",
+      "harvest-christian-college:source:2",
+      "harvest-christian-college:source:3",
+      "harvest-christian-college:source:4"
+    ]
+  }
+}
